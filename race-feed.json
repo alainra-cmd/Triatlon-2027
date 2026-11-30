@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T13:19:52.669964+00:00",
+  "generatedAt": "2026-11-30T01:34:17.321860+00:00",
   "season": 2027,
   "sourceCount": 27,
   "successfulSources": 12,
-  "failedSources": 3,
+  "failedSources": 2,
   "events": [
     {
       "id": "challenge-europe-a59407935cc986",
@@ -3988,19 +3988,19 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "needs_review",
-      "message": "Se han consultado 10 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
-      "pages": 10,
+      "message": "Se han consultado 12 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
+      "pages": 12,
       "events": 0,
-      "failedLinks": 3
+      "failedLinks": 1
     },
     {
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
-      "pages": 10,
+      "message": "Extracción completada",
+      "pages": 13,
       "events": 28,
-      "failedLinks": 3
+      "failedLinks": 0
     },
     {
       "id": "andalucia",
@@ -4041,10 +4041,10 @@
       "id": "canarias",
       "name": "Federación Canaria",
       "status": "needs_review",
-      "message": "Se han consultado 13 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
-      "pages": 13,
+      "message": "Se han consultado 12 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /en/rreviewsxqn/prevent-stolen-identity: 404 Client Error: Not Found for url: https://www.fecantri.org/en/rreviewsxqn/prevent-stole",
+      "pages": 12,
       "events": 0,
-      "failedLinks": 0
+      "failedLinks": 1
     },
     {
       "id": "cantabria",
@@ -4113,8 +4113,8 @@
       "id": "madrid",
       "name": "Federación Madrileña · Calendario",
       "status": "needs_review",
-      "message": "Se han consultado 10 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
-      "pages": 10,
+      "message": "Se han consultado 9 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
+      "pages": 9,
       "events": 0,
       "failedLinks": 0
     },
@@ -4139,10 +4139,11 @@
     {
       "id": "rioja",
       "name": "Federación Riojana",
-      "status": "error",
-      "message": "HTTPSConnectionPool(host='fertriatlon.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in viol",
-      "pages": 0,
-      "events": 0
+      "status": "needs_review",
+      "message": "Se han consultado 8 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
+      "pages": 8,
+      "events": 0,
+      "failedLinks": 0
     },
     {
       "id": "valencia",
