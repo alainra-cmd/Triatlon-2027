@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T14:21:00.442472+00:00",
+  "generatedAt": "2026-12-01T20:36:57.572403+00:00",
   "season": 2027,
   "sourceCount": 27,
-  "successfulSources": 12,
+  "successfulSources": 13,
   "failedSources": 2,
   "events": [
     {
@@ -502,6 +502,22 @@
       "url": "https://www.triatlonaragon.org/Competicion/28259/v-duatlon-sprint-rubielos-de-mora",
       "sourceUrl": "https://www.triatlonaragon.org/Competiciones",
       "sourceName": "Federación Aragonesa · Competiciones",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "navarra-ff7d914d8e456e",
+      "name": "Duatlón Principado de Viana, Cto Navarro",
+      "date": "2027-02-27",
+      "place": "Viana",
+      "country": "España",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.navarratriatlon.com/files/fntriat/1034-cartel-xi-duatlon-principado-de-viana.jpg",
+      "sourceUrl": "https://www.navarratriatlon.com/",
+      "sourceName": "Federación Navarra",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -3885,10 +3901,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
+      "message": "Extracción completada Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 12,
       "events": 28,
-      "failedLinks": 0
+      "failedLinks": 1
     },
     {
       "id": "andalucia",
@@ -4018,10 +4034,10 @@
     {
       "id": "navarra",
       "name": "Federación Navarra",
-      "status": "needs_review",
-      "message": "Se han consultado 13 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
+      "status": "ok",
+      "message": "Extracción completada",
       "pages": 13,
-      "events": 0,
+      "events": 1,
       "failedLinks": 0
     },
     {
