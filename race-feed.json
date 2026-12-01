@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:37:44.318341+00:00",
+  "generatedAt": "2026-12-01T02:00:48.617044+00:00",
   "season": 2027,
   "sourceCount": 27,
   "successfulSources": 12,
@@ -2874,6 +2874,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "aragon-5389dde8ca29d0",
+      "name": "← Anterior ★ Cto II Triatlón Olímpico La Estanca PRN -CTO. ARAGÓN TRIATLÓN OLIMPICO 2027 8 agosto 2027",
+      "date": "2027-08-08",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatlonaragon.org/Competicion/28273/ii-triatlon-olimpico-la-estanca-prn-cto-aragon-triatlon-olimpico-2027",
+      "sourceUrl": "https://www.triatlonaragon.org/Competiciones",
+      "sourceName": "Federación Aragonesa · Competiciones",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "ironman-directory-47562dd0dfcdee",
       "name": "5150 Hradec Králové",
       "date": "2027-08-15",
@@ -3869,10 +3885,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
-      "pages": 12,
+      "message": "Extracción completada",
+      "pages": 13,
       "events": 28,
-      "failedLinks": 1
+      "failedLinks": 0
     },
     {
       "id": "andalucia",
@@ -3889,15 +3905,15 @@
       "status": "ok",
       "message": "Extracción completada",
       "pages": 13,
-      "events": 9,
+      "events": 10,
       "failedLinks": 0
     },
     {
       "id": "asturias",
       "name": "Federación Asturiana · Eventos",
       "status": "needs_review",
-      "message": "Se han consultado 6 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
-      "pages": 6,
+      "message": "Se han consultado 7 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
+      "pages": 7,
       "events": 0,
       "failedLinks": 0
     },
