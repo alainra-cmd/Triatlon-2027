@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T02:24:58.775692+00:00",
+  "generatedAt": "2026-12-02T14:29:10.391957+00:00",
   "season": 2027,
   "sourceCount": 27,
-  "successfulSources": 13,
+  "successfulSources": 14,
   "failedSources": 2,
   "events": [
     {
@@ -716,6 +716,22 @@
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios",
       "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
+    },
+    {
+      "id": "fetri-91700746898415",
+      "name": "Lanzarote volverá a situarse en el foco del triatlón internacional con la celebración de la segunda edición de su Copa del Mundo, que abrirá el calend",
+      "date": "2027-03-07",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlon.org/",
+      "sourceUrl": "https://triatlon.org/",
+      "sourceName": "FETRI · España",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
       "id": "clm-c01ebd38185ff5",
@@ -3891,11 +3907,11 @@
     {
       "id": "fetri",
       "name": "FETRI · España",
-      "status": "needs_review",
-      "message": "Se han consultado 12 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
-      "pages": 12,
-      "events": 0,
-      "failedLinks": 1
+      "status": "ok",
+      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
+      "pages": 11,
+      "events": 1,
+      "failedLinks": 2
     },
     {
       "id": "fetri-2027-calendar",
@@ -3903,7 +3919,7 @@
       "status": "ok",
       "message": "Extracción completada",
       "pages": 13,
-      "events": 28,
+      "events": 29,
       "failedLinks": 0
     },
     {
