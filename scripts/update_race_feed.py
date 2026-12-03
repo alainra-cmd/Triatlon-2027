@@ -93,7 +93,7 @@ def infer_country(text):
  countries={"espana":"Spain","españa":"Spain","spain":"Spain","portugal":"Portugal","francia":"France","france":"France","alemania":"Germany","germany":"Germany","italia":"Italy","italy":"Italy","austria":"Austria","belgica":"Belgium","belgium":"Belgium","paises bajos":"Netherlands","netherlands":"Netherlands","suiza":"Switzerland","switzerland":"Switzerland","reino unido":"United Kingdom","united kingdom":"United Kingdom","irlanda":"Ireland","ireland":"Ireland","suecia":"Sweden","sweden":"Sweden","noruega":"Norway","norway":"Norway","dinamarca":"Denmark","denmark":"Denmark","finlandia":"Finland","finland":"Finland","polonia":"Poland","poland":"Poland","chequia":"Czechia","czechia":"Czechia","eslovaquia":"Slovakia","slovakia":"Slovakia","eslovenia":"Slovenia","slovenia":"Slovenia","croacia":"Croatia","croatia":"Croatia","hungria":"Hungary","hungary":"Hungary","grecia":"Greece","greece":"Greece","estonia":"Estonia","letonia":"Latvia","lituania":"Lithuania","malta":"Malta","chipre":"Cyprus","islandia":"Iceland"}
  country_codes={"esp":"Spain","por":"Portugal","fra":"France","ger":"Germany","deu":"Germany","ita":"Italy","aut":"Austria","bel":"Belgium","ned":"Netherlands","sui":"Switzerland","gbr":"United Kingdom","irl":"Ireland","swe":"Sweden","nor":"Norway","den":"Denmark","fin":"Finland","pol":"Poland","cze":"Czechia","svk":"Slovakia","slo":"Slovenia","cro":"Croatia","hun":"Hungary"}
  for code,value in country_codes.items():
-  if re.search(r"\\b"+code+r"\\b",t):return value
+  if re.search(r"\b"+code+r"\b",t):return value
  for key,value in countries.items():
   if key in t:return value
  return ""
