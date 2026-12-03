@@ -12,6 +12,8 @@ YEAR = 2027
 HEADERS = {"User-Agent": "Triatlon2027CalendarBot/1.0 (+https://github.com/alainra-cmd/Triatlon-2027)"}
 SOURCES = [
  {"id":"fetri","name":"FETRI · España","country":"España","kind":"federation","url":"https://triatlon.org/"},
+ {"id":"world-triathlon","name":"World Triathlon · Calendario internacional","country":"Europe","kind":"federation","url":"https://triathlon.org/events"},
+ {"id":"addon-sport","name":"Add On Sport · Eventos e inscripciones","country":"España","kind":"supplemental","url":"https://www.addonsport.com/"},
  {"id":"fetri-2027-calendar","name":"FETRI · Calendario nacional e internacional 2027","country":"España","kind":"federation","url":"https://triatlon.org/noticias/fetri-lanza-el-calendario-de-competiciones-nacionales-e-internacionales-en-el-ano-2027/"},
  {"id":"andalucia","name":"Federación Andaluza","country":"España","kind":"regional","url":"https://triatlonandalucia.org/"},
  {"id":"aragon","name":"Federación Aragonesa · Competiciones","country":"España","kind":"regional","url":"https://www.triatlonaragon.org/Competiciones"},
@@ -62,8 +64,8 @@ def date_from(text):
   else:
    day,mo,y=map(int,m.group(4,5,6))
   if y==YEAR and 1<=mo<=12 and 1<=day<=31:return f"{y:04d}-{mo:02d}-{day:02d}"
- # English/Spanish/Portuguese month-name dates
- m=re.search(r"\b(\d{1,2})\s+(?:de\s+)?(January|Jan|February|Feb|March|Mar|April|Apr|May|June|Jun|July|Jul|August|Aug|September|Sep|October|Oct|November|Nov|December|Dec|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|janeiro|fevereiro|março|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\s+(?:de\s+)?2027\b",t,re.I)
+ # English/Spanish/Portuguese month-name dates, including date ranges such as 29-30 Jan 2027
+ m=re.search(r"\b(\d{1,2})(?:\s*[-–]\s*\d{1,2})?\s+(?:de\s+)?(January|Jan|February|Feb|March|Mar|April|Apr|May|June|Jun|July|Jul|August|Aug|September|Sep|October|Oct|November|Nov|December|Dec|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|janeiro|fevereiro|março|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\s+(?:de\s+)?2027\b",t,re.I)
  if m:
   mo=MONTHS.get(m.group(2).lower())
   if mo:return f"2027-{mo:02d}-{int(m.group(1)):02d}"
@@ -88,7 +90,7 @@ def fetch(url):
 
 def infer_country(text):
  t=norm(text)
- countries={"espana":"Spain","españa":"Spain","spain":"Spain","portugal":"Portugal","francia":"France","france":"France","alemania":"Germany","germany":"Germany","italia":"Italy","italy":"Italy","austria":"Austria","belgica":"Belgium","belgium":"Belgium","paises bajos":"Netherlands","netherlands":"Netherlands","suiza":"Switzerland","switzerland":"Switzerland","reino unido":"United Kingdom","united kingdom":"United Kingdom","irlanda":"Ireland","ireland":"Ireland","suecia":"Sweden","sweden":"Sweden","noruega":"Norway","norway":"Norway","dinamarca":"Denmark","denmark":"Denmark","finlandia":"Finland","finland":"Finland","polonia":"Poland","poland":"Poland","chequia":"Czechia","czechia":"Czechia","eslovaquia":"Slovakia","slovakia":"Slovakia","eslovenia":"Slovenia","slovenia":"Slovenia","croacia":"Croatia","croatia":"Croatia","hungria":"Hungary","hungary":"Hungary","grecia":"Greece","greece":"Greece","estonia":"Estonia","letonia":"Latvia","lituania":"Lithuania","malta":"Malta","chipre":"Cyprus","islandia":"Iceland"}
+ countries={"espana":"Spain","españa":"Spain","spain":"Spain","esp":"Spain","es":"Spain","portugal":"Portugal","por":"Portugal","pt":"Portugal","francia":"France","france":"France","fra":"France","alemania":"Germany","germany":"Germany","ger":"Germany","deu":"Germany","italia":"Italy","italy":"Italy","ita":"Italy","austria":"Austria","aut":"Austria","belgica":"Belgium","belgium":"Belgium","bel":"Belgium","paises bajos":"Netherlands","netherlands":"Netherlands","ned":"Netherlands","suiza":"Switzerland","switzerland":"Switzerland","sui":"Switzerland","reino unido":"United Kingdom","united kingdom":"United Kingdom","gbr":"United Kingdom","irlanda":"Ireland","ireland":"Ireland","irl":"Ireland","suecia":"Sweden","sweden":"Sweden","swe":"Sweden","noruega":"Norway","norway":"Norway","nor":"Norway","dinamarca":"Denmark","denmark":"Denmark","den":"Denmark","finlandia":"Finland","finland":"Finland","fin":"Finland","polonia":"Poland","poland":"Poland","pol":"Poland","chequia":"Czechia","czechia":"Czechia","cze":"Czechia","eslovaquia":"Slovakia","slovakia":"Slovakia","svk":"Slovakia","eslovenia":"Slovenia","slovenia":"Slovenia","slo":"Slovenia","croacia":"Croatia","croatia":"Croatia","cro":"Croatia","hungria":"Hungary","hungary":"Hungary","hun":"Hungary","grecia":"Greece","greece":"Greece","estonia":"Estonia","letonia":"Latvia","lituania":"Lithuania","malta":"Malta","chipre":"Cyprus","islandia":"Iceland"}
  for key,value in countries.items():
   if key in t:return value
  return ""
@@ -164,8 +166,9 @@ def extract_cards(soup,source,page_url):
  selectors='article, [itemtype*="Event"], [class*="event"], [class*="race"], [class*="prova"], [class*="compet"]'
  for node in soup.select(selectors):
   text=clean(node.get_text(" ",strip=True))
-  if len(text)<20 or len(text)>1800 or not SPORT.search(text):continue
-  date=date_from(text)
+  date_text=" ".join([text]+[str(t.get("datetime","")) for t in node.find_all("time") if t.get("datetime")])
+  if len(text)<20 or len(text)>1800 or not SPORT.search(text+" "+date_text):continue
+  date=date_from(date_text)
   if not date:continue
   heading=node.find(["h1","h2","h3","h4"])
   name=clean(heading.get_text(" ",strip=True)) if heading else ""
