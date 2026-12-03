@@ -44,6 +44,12 @@ class RaceFeedTests(unittest.TestCase):
     def test_abbreviated_month_date(self):
         self.assertEqual(race_feed.date_from("17 Apr 2027 08:00"), "2027-04-17")
 
+    def test_world_triathlon_date_range(self):
+        self.assertEqual(race_feed.date_from("29-30 Jan 2027"), "2027-01-29")
+
+    def test_world_triathlon_country_code(self):
+        self.assertEqual(race_feed.infer_country("Tarragona, ESP"), "Spain")
+
     def test_challenge_calendar_card(self):
         from bs4 import BeautifulSoup
         source = {"id":"challenge-europe","name":"Challenge Family · Europa","country":"Europe","kind":"franchise","url":"https://challengefamily.com/races/?_continent=europe"}
