@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:12:46.672276+00:00",
+  "generatedAt": "2026-12-03T14:34:57.423560+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 14,
@@ -3926,7 +3926,7 @@
       "id": "addon-sport",
       "name": "Add On Sport · Eventos e inscripciones",
       "status": "error",
-      "message": "521 Server Error: <none> for url: https://www.addonsport.com/",
+      "message": "525 Server Error: <none> for url: https://www.addonsport.com/",
       "pages": 0,
       "events": 0
     },
@@ -3978,10 +3978,10 @@
       "id": "canarias",
       "name": "Federación Canaria",
       "status": "needs_review",
-      "message": "Se han consultado 12 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /en/rreviewsxqn/prevent-stolen-identity: 404 Client Error: Not Found for url: https://www.fecantri.org/en/rreviewsxqn/prevent-stole",
-      "pages": 12,
+      "message": "Se han consultado 13 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
+      "pages": 13,
       "events": 0,
-      "failedLinks": 1
+      "failedLinks": 0
     },
     {
       "id": "cantabria",
