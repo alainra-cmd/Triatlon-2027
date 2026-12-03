@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:29:10.391957+00:00",
+  "generatedAt": "2026-12-03T02:38:16.557408+00:00",
   "season": 2027,
   "sourceCount": 27,
   "successfulSources": 14,
@@ -2247,22 +2247,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "aragon-a19cef650ba398",
-      "name": "← Anterior Escolar I Triatlón Cros Escolar Centro Natación Helios 19 junio 2027",
-      "date": "2027-06-19",
-      "place": "Localidad por confirmar",
-      "country": "España",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://www.triatlonaragon.org/Competicion/28270/i-triatlon-cros-escolar-centro-natacion-helios",
-      "sourceUrl": "https://www.triatlonaragon.org/Competiciones",
-      "sourceName": "Federación Aragonesa · Competiciones",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "cataluna-ee9e6d74f5a540",
       "name": "13É TRIATLÓ L`3SCOLA KATOA - ANYS 2012 AL 2022",
       "date": "2027-06-20",
@@ -2374,6 +2358,22 @@
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios",
       "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
+    },
+    {
+      "id": "aragon-6b7a605e21fe6b",
+      "name": "← Anterior ★ Cto XVI TRIATLÓN CROS VILLA DE SÁDABA 20 junio 2027",
+      "date": "2027-06-20",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatlonaragon.org/Competicion/28287/xvi-triatlon-cros-villa-de-sadaba",
+      "sourceUrl": "https://www.triatlonaragon.org/Competiciones",
+      "sourceName": "Federación Aragonesa · Competiciones",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
       "id": "fetri-2027-calendar-f3c40614cbc17b",
@@ -3908,19 +3908,19 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
-      "pages": 11,
+      "message": "Extracción completada Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
+      "pages": 12,
       "events": 1,
-      "failedLinks": 2
+      "failedLinks": 1
     },
     {
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
+      "message": "Extracción completada Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 12,
       "events": 29,
-      "failedLinks": 0
+      "failedLinks": 1
     },
     {
       "id": "andalucia",
@@ -3988,8 +3988,8 @@
       "id": "cyl",
       "name": "Federación Castilla y León",
       "status": "needs_review",
-      "message": "Se han consultado 8 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
-      "pages": 8,
+      "message": "Se han consultado 9 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
+      "pages": 9,
       "events": 0,
       "failedLinks": 0
     },
