@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:12:31.936820+00:00",
+  "generatedAt": "2026-12-04T20:21:27.585815+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 15,
@@ -3966,10 +3966,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
-      "pages": 12,
+      "message": "Extracción completada Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 11,
       "events": 29,
-      "failedLinks": 1
+      "failedLinks": 2
     },
     {
       "id": "andalucia",
