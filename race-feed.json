@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T19:36:46.273569+00:00",
+  "generatedAt": "2026-12-04T19:46:37.312132+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 15,
-  "failedSources": 3,
+  "failedSources": 4,
   "events": [
     {
       "id": "challenge-europe-a59407935cc986",
@@ -3940,10 +3940,10 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
-      "pages": 11,
+      "message": "Extracción completada Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
+      "pages": 12,
       "events": 1,
-      "failedLinks": 2
+      "failedLinks": 1
     },
     {
       "id": "world-triathlon",
@@ -3966,10 +3966,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
+      "message": "Extracción completada Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 10,
       "events": 29,
-      "failedLinks": 0
+      "failedLinks": 3
     },
     {
       "id": "andalucia",
@@ -4108,11 +4108,10 @@
     {
       "id": "rioja",
       "name": "Federación Riojana",
-      "status": "needs_review",
-      "message": "Se han consultado 8 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
-      "pages": 8,
-      "events": 0,
-      "failedLinks": 0
+      "status": "error",
+      "message": "403 Client Error: Forbidden for url: https://fertriatlon.com/",
+      "pages": 0,
+      "events": 0
     },
     {
       "id": "valencia",
