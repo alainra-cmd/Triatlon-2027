@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:28:42.341120+00:00",
+  "generatedAt": "2026-12-04T19:36:46.273569+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 15,
@@ -3940,10 +3940,10 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
-      "pages": 12,
+      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
+      "pages": 11,
       "events": 1,
-      "failedLinks": 1
+      "failedLinks": 2
     },
     {
       "id": "world-triathlon",
@@ -3958,7 +3958,7 @@
       "id": "addon-sport",
       "name": "Add On Sport · Eventos e inscripciones",
       "status": "error",
-      "message": "525 Server Error: <none> for url: https://www.addonsport.com/",
+      "message": "521 Server Error: <none> for url: https://www.addonsport.com/",
       "pages": 0,
       "events": 0
     },
