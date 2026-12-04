@@ -309,15 +309,27 @@ header::before{
 header .stats{z-index:2!important}
 header .app-version{z-index:3!important}
 </style>
+<style id="six-metric-premium-row">
+header .stats{display:none!important}
+.six-metric-grid{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:7px!important;margin:12px 0 14px!important}
+.six-metric-grid .status-tile{min-width:0!important;min-height:72px!important;padding:8px 4px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:5px!important;text-align:center!important;border-radius:12px!important;font:inherit!important;cursor:pointer!important;transition:transform .16s ease,filter .16s ease,box-shadow .16s ease!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 4px 10px rgba(0,0,0,.32)!important}
+.six-metric-grid .status-tile b{display:block!important;font-size:19px!important;line-height:1!important;font-weight:900!important;font-variant-numeric:tabular-nums}
+.six-metric-grid .status-tile span{display:block!important;font-size:9px!important;line-height:1.15!important;letter-spacing:.1px!important;font-weight:800!important;overflow-wrap:anywhere}
+.six-metric-grid .status-tile:active{transform:translateY(2px) scale(.97)!important;filter:brightness(1.2)!important}
+.six-metric-grid .status-tile:focus-visible{outline:2px solid #e8faff!important;outline-offset:2px!important}
+.six-metric-grid .metric-interest{background:linear-gradient(150deg,#123b53,#081b2c)!important;border:1px solid #28b9e8!important;color:#d9f7ff!important}
+.six-metric-grid .metric-registered{background:linear-gradient(150deg,#174a3d,#0a241f)!important;border:1px solid #36d69a!important;color:#dcfff0!important}
+.six-metric-grid .metric-reminders{background:linear-gradient(150deg,#493718,#24190c)!important;border:1px solid #e9a43c!important;color:#fff0d2!important}
+.six-metric-grid .status-confirmed{background:linear-gradient(150deg,#174a3d,#0a241f)!important;border:1px solid #36d69a!important;color:#dcfff0!important}
+.six-metric-grid .status-open{background:linear-gradient(150deg,#57401a,#2c210e)!important;border:1px solid #f5ad43!important;color:#fff0d2!important}
+.six-metric-grid .status-sold{background:linear-gradient(150deg,#54252c,#2b1118)!important;border:1px solid #ed6877!important;color:#ffe1e5!important}
+@media(max-width:430px){.six-metric-grid{gap:5px!important;margin:10px 0 12px!important}.six-metric-grid .status-tile{min-height:66px!important;padding:6px 2px!important;border-radius:9px!important;gap:4px!important}.six-metric-grid .status-tile b{font-size:17px!important}.six-metric-grid .status-tile span{font-size:8px!important;letter-spacing:0!important}}
+@media(prefers-reduced-motion:reduce){.six-metric-grid .status-tile{transition:none!important}}
+</style>
 </head>
 <body>
 <header>
  <span class="app-version" aria-label="Versión de la aplicación">V16.5</span>
- <div class="stats">
-  <div class="stat"><b id="countInterested">0</b><span>ME INTERESAN</span></div>
-  <div class="stat"><b id="countRegistered">0</b><span>INSCRITO</span></div>
-  <div class="stat"><b id="countReminders">0</b><span>AVISOS ACTIVOS</span></div>
- </div>
 </header>
 <nav aria-label="Navegación principal" class="main-navigation">
  <button class="active" data-tab="calendar"><span class="nav-icon">🏁</span><span>Pruebas</span></button>
@@ -331,7 +343,10 @@ header .app-version{z-index:3!important}
 <main>
 <section id="calendar" class="panel active">
 
- <div class="status-grid">
+ <div class="status-grid six-metric-grid">
+  <button type="button" class="status-tile metric-tile metric-interest" id="openInterested" aria-label="Abrir mis pruebas de interés"><b id="countInterested">0</b><span>ME INTERESAN</span></button>
+  <button type="button" class="status-tile metric-tile metric-registered" id="openRegistered" aria-label="Abrir mis pruebas inscritas"><b id="countRegistered">0</b><span>INSCRITO</span></button>
+  <button type="button" class="status-tile metric-tile metric-reminders" id="openReminders" aria-label="Abrir avisos activos"><b id="countReminders">0</b><span>AVISOS</span></button>
   <button type="button" class="status-tile status-confirmed" id="openConfirmedEvents" aria-label="Mostrar pruebas con fecha confirmada"><b id="dateConfirmedCount">0</b><span>FECHAS CONFIRMADAS</span></button>
   <button type="button" class="status-tile status-open" id="openAvailableEvents" aria-label="Mostrar pruebas con plazas abiertas"><b id="placesOpenCount">0</b><span>PLAZAS ABIERTAS</span></button>
   <button type="button" class="status-tile status-sold" id="openSoldOutEvents" aria-label="Mostrar pruebas agotadas"><b id="soldOutCount">0</b><span>AGOTADAS</span></button>
@@ -1085,6 +1100,9 @@ render();checkReminders();{const prev=data.lastStatusAttemptAt;const label=docum
   document.getElementById('openConfirmedEvents').addEventListener('click',()=>showStatusEvents('confirmed'));
   document.getElementById('openAvailableEvents').addEventListener('click',()=>showStatusEvents('open'));
   document.getElementById('openSoldOutEvents').addEventListener('click',()=>showStatusEvents('sold'));
+  document.getElementById('openInterested').addEventListener('click',()=>document.querySelector('nav [data-tab="myraces"]')?.click());
+  document.getElementById('openRegistered').addEventListener('click',()=>document.querySelector('nav [data-tab="myraces"]')?.click());
+  document.getElementById('openReminders').addEventListener('click',()=>document.querySelector('nav [data-tab="reminders"]')?.click());
   document.getElementById('closeStatusEventsModal').addEventListener('click',()=>modal.classList.remove('show'));
   modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('show'))modal.classList.remove('show')});
