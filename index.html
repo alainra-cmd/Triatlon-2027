@@ -338,19 +338,53 @@ main{padding-top:0!important}
  .panel.active{margin-top:0!important;padding-top:0!important}
  .six-metric-grid{margin:0 0 12px!important}
 }
+/* Rediseño Idea 1 · seis accesos gráficos en una única fila */
+<style id="navigation-icon-premium-redesign">
+nav.main-navigation.icon-only-navigation{
+ box-sizing:border-box!important;width:100%!important;min-height:72px!important;
+ display:flex!important;flex-wrap:nowrap!important;align-items:center!important;
+ justify-content:stretch!important;gap:8px!important;padding:8px 12px!important;
+ overflow:hidden!important;background:rgba(5,14,25,.98)!important;
+ border-bottom:1px solid #1c5674!important;box-shadow:0 6px 20px #0009!important;
+}
+nav.main-navigation.icon-only-navigation button{
+ box-sizing:border-box!important;flex:1 1 0!important;width:0!important;min-width:0!important;
+ min-height:54px!important;height:54px!important;padding:5px 2px!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;
+ justify-content:center!important;gap:0!important;border:1px solid #17618a!important;
+ border-radius:14px!important;background:linear-gradient(145deg,#12344e,#081a2b)!important;
+ color:#dceefa!important;box-shadow:inset 0 1px 0 #ffffff18,0 3px 9px #0006!important;
+ transition:background .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease!important;
+}
+nav.main-navigation.icon-only-navigation button .nav-icon{
+ display:block!important;font-size:33px!important;line-height:1!important;filter:drop-shadow(0 2px 3px #0008)!important;
+}
+nav.main-navigation.icon-only-navigation button .nav-label{display:none!important}
+nav.main-navigation.icon-only-navigation button.active{
+ background:linear-gradient(145deg,#13c7d7,#0876ae)!important;border:1px solid #65f1ff!important;
+ color:#fff!important;box-shadow:0 0 0 1px #20d9ed66,0 0 17px #00cce866,inset 0 1px 0 #ffffff66!important;
+}
+nav.main-navigation.icon-only-navigation button:focus-visible{outline:3px solid #e8fbff!important;outline-offset:2px!important}
+@media(max-width:650px){
+ nav.main-navigation.icon-only-navigation{top:218px!important;min-height:66px!important;gap:5px!important;padding:6px 7px!important}
+ nav.main-navigation.icon-only-navigation button{min-height:52px!important;height:52px!important;border-radius:12px!important}
+ nav.main-navigation.icon-only-navigation button .nav-icon{font-size:29px!important}
+}
+@media(prefers-reduced-motion:reduce){nav.main-navigation.icon-only-navigation button{transition:none!important}}
+</style>
 </style>
 </head>
 <body>
 <header>
  <span class="app-version" aria-label="Versión de la aplicación">V16.5</span>
 </header>
-<nav aria-label="Navegación principal" class="main-navigation">
- <button class="active" data-tab="calendar"><span class="nav-icon">🏁</span><span>Pruebas</span></button>
- <button data-tab="map"><span class="nav-icon">📍</span><span>Mapa</span></button>
- <button data-tab="myraces"><span class="nav-icon">🏆</span><span>Mi temporada</span></button>
- <button data-tab="workcalendar"><span class="nav-icon">🗓️</span><span>Calendario</span></button>
- <button data-tab="reminders"><span class="nav-icon">🔔</span><span>Avisos</span></button>
- <button data-tab="settings"><span class="nav-icon">⚙️</span><span>Datos y ajustes</span></button>
+<nav aria-label="Navegación principal" class="main-navigation icon-only-navigation">
+ <button class="active" data-tab="calendar" aria-label="Pruebas" title="Pruebas"><span class="nav-icon" aria-hidden="true">🏁</span><span class="nav-label">Pruebas</span></button>
+ <button data-tab="map" aria-label="Mapa" title="Mapa"><span class="nav-icon" aria-hidden="true">📍</span><span class="nav-label">Mapa</span></button>
+ <button data-tab="myraces" aria-label="Mi temporada" title="Mi temporada"><span class="nav-icon" aria-hidden="true">🏆</span><span class="nav-label">Mi temporada</span></button>
+ <button data-tab="workcalendar" aria-label="Calendario" title="Calendario"><span class="nav-icon" aria-hidden="true">🗓️</span><span class="nav-label">Calendario</span></button>
+ <button data-tab="reminders" aria-label="Avisos" title="Avisos"><span class="nav-icon" aria-hidden="true">🔔</span><span class="nav-label">Avisos</span></button>
+ <button data-tab="settings" aria-label="Datos y ajustes" title="Datos y ajustes"><span class="nav-icon" aria-hidden="true">⚙️</span><span class="nav-label">Datos y ajustes</span></button>
 </nav>
 
 <main>
