@@ -1177,9 +1177,10 @@ render();checkReminders();{const prev=data.lastStatusAttemptAt;const label=docum
 
 <style id="race-filter-clear-button">
 .filter-clear-row{display:flex;justify-content:flex-end;padding:0 8px 5px;min-height:0}
-.filter-clear-btn{width:25px;height:25px;min-width:25px;padding:0!important;border:1px solid #e05b68!important;border-radius:50%!important;background:#48202b!important;color:#ffdce2!important;font-size:19px!important;font-weight:800;line-height:1!important;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 2px 7px #0004}
+.filter-clear-btn{width:25px;height:25px;min-width:25px;padding:0!important;border:1px solid #e05b68!important;border-radius:50%!important;background:#48202b!important;color:#ffdce2!important;font-size:19px!important;font-weight:800;line-height:1!important;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 2px 7px #0004;transition:transform .12s ease,background-color .12s ease;outline:none!important;-webkit-tap-highlight-color:transparent}
+.filter-clear-btn:hover,.filter-clear-btn:focus,.filter-clear-btn:focus-visible{background:#48202b!important;color:#ffdce2!important;border-color:#e05b68!important;outline:none!important;box-shadow:0 2px 7px #0004!important}
+.filter-clear-btn:active{background:#48202b!important;transform:scale(.92)}
 .filter-clear-btn[hidden]{display:none!important}
-.filter-clear-btn:active{transform:scale(.92)}
 </style>
 </body></html>
 
