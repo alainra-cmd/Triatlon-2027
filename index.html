@@ -847,7 +847,7 @@ document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()
 
 
 ['typeFilter','franchiseFilter','monthFilter','distanceFilter','communityFilter','interestFilter','availabilityFilter','search'].forEach(id=>{const el=document.getElementById(id);if(el){el.addEventListener('input',render);el.addEventListener('change',render);}});
- document.getElementById('clearRaceFilters')?.addEventListener('click',()=>{['typeFilter','distanceFilter','communityFilter','franchiseFilter','monthFilter','interestFilter','availabilityFilter','search'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});render();});
+ document.getElementById('clearRaceFilters')?.addEventListener('click',(event)=>{['typeFilter','distanceFilter','communityFilter','franchiseFilter','monthFilter','interestFilter','availabilityFilter','search'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});render();event.currentTarget.blur();});
 document.addEventListener('change',e=>{if(e.target.dataset.mark){let x=data.events.find(x=>x.id===e.target.dataset.id);if(x){x[e.target.dataset.mark]=e.target.checked;if(e.target.dataset.mark==='registered'&&e.target.checked)x.interested=true;save()}}});
 document.addEventListener('click',e=>{
  let edit=e.target.closest('[data-edit]');if(edit)openEvent(edit.dataset.edit);
