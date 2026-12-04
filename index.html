@@ -434,6 +434,10 @@ nav.main-navigation.icon-only-navigation button:focus-visible{outline:3px solid 
   <h3 id="workMonthTitle">Enero 2027</h3>
   <button class="secondary" type="button" data-work-month="1" aria-label="Mes siguiente">›</button>
  </div>
+ <div class="work-team-strip" aria-label="Configuración laboral">
+  <div class="work-team-main"><span class="work-team-kicker">CALENDARIO LABORAL</span><strong>MICHELIN · EQUIPO 1</strong></div>
+  <span class="work-cycle-chip">CICLO 4×8</span>
+ </div>
  <div class="work-legend" aria-label="Leyenda del calendario">
   <span><i class="legend-swatch race-free"></i>Prueba deportiva</span>
   <span><i class="legend-swatch shift-x"></i>Día X</span>
@@ -1270,6 +1274,61 @@ render();checkReminders();{const prev=data.lastStatusAttemptAt;const label=docum
 .filter-clear-btn:hover,.filter-clear-btn:focus,.filter-clear-btn:focus-visible{background:#48202b!important;color:#ffdce2!important;border-color:#e05b68!important;outline:none!important;box-shadow:0 2px 7px #0004!important}
 .filter-clear-btn:active{background:#48202b!important;transform:scale(.92)}
 .filter-clear-btn[hidden]{display:none!important}
+</style>
+
+<style id="calendar-redesign-option-c">
+/* Rediseño C · calendario compacto integrado con el ciclo laboral */
+#workcalendar{--cal-cyan:#19d8e3;--cal-panel:#102438}
+#workcalendar .work-month-nav{
+ display:grid!important;grid-template-columns:42px minmax(0,1fr) 42px!important;
+ align-items:center!important;gap:9px!important;margin:2px 0 8px!important;
+ padding:7px 9px!important;border:1px solid #28516a!important;
+ border-radius:15px!important;background:linear-gradient(110deg,#102b40,#0b1c2c)!important;
+ box-shadow:0 5px 16px #0003!important
+}
+#workcalendar .work-month-nav h3{font-size:18px!important;letter-spacing:.3px;color:#f4fbff!important}
+#workcalendar .work-month-nav button{width:40px!important;height:38px!important;
+ border-radius:11px!important;background:#17384e!important;border:1px solid #32627b!important;
+ color:#5ceaf0!important;font-size:25px!important;box-shadow:inset 0 1px #ffffff12!important}
+#workcalendar .work-team-strip{
+ display:flex;align-items:center;justify-content:space-between;gap:10px;
+ margin:0 0 8px;padding:9px 12px;border:1px solid #254b64;border-radius:12px;
+ background:linear-gradient(105deg,#102c43,#102033)
+}
+#workcalendar .work-team-main{display:flex;flex-direction:column;gap:1px}
+#workcalendar .work-team-kicker{font-size:9px;font-weight:850;letter-spacing:1.2px;color:#8daec2}
+#workcalendar .work-team-main strong{font-size:13px;letter-spacing:.45px;color:#f2f9ff}
+#workcalendar .work-cycle-chip{padding:5px 9px;border:1px solid #168b9b;border-radius:8px;
+ background:#073b4a;color:#65edf0;font-size:10px;font-weight:900;letter-spacing:.6px;white-space:nowrap}
+#workcalendar .work-legend{
+ display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px!important;
+ margin:0 0 7px!important;padding:7px!important;border:1px solid #203e55;
+ border-radius:11px;background:#0b1a29
+}
+#workcalendar .work-legend span{display:flex;align-items:center;gap:4px;min-width:0;
+ font-size:9px!important;line-height:1.15;color:#c1d3e1!important}
+#workcalendar .legend-swatch{width:10px!important;height:10px!important;flex:0 0 10px}
+#workcalendar .work-month-grid{gap:3px!important;padding:6px!important;
+ border-color:#294b63!important;background:#0b1a29!important;box-shadow:0 6px 18px #0003}
+#workcalendar .work-weekday{font-size:10px!important;padding:2px 0 4px!important;color:#83a8bf!important}
+#workcalendar .work-day{min-height:57px!important;padding:4px!important;border-radius:7px!important;
+ border-color:#29465d!important;box-shadow:inset 0 1px #ffffff08}
+#workcalendar .work-day-number{font-size:12px!important;font-weight:850}
+#workcalendar .work-day-race{font-size:8px!important;line-height:1.1!important;margin-top:3px!important}
+#workcalendar .work-day.day-work{background:#672334!important;border-color:#c94c65!important;color:#fff!important}
+#workcalendar .work-day.shift-x{background:#553716!important;border-color:#d9943b!important;color:#ffe0ad!important}
+#workcalendar .work-day.day-off{background:#e8f0f5!important;border-color:#c4d5e0!important;color:#183247!important}
+#workcalendar .work-day.race-free{background:#d7f4e8!important;border-color:#53b88c!important;color:#145b3e!important}
+#workcalendar .work-day.has-races{cursor:pointer;outline:1px solid #5eddb2;outline-offset:-2px}
+#workcalendar> .card{margin-top:12px!important;border-color:#29465f!important}
+@media(max-width:430px){
+ #workcalendar .work-month-nav h3{font-size:16px!important}
+ #workcalendar .work-day{min-height:49px!important;padding:3px!important}
+ #workcalendar .work-day-number{font-size:11px!important}
+ #workcalendar .work-day-race{font-size:7px!important}
+ #workcalendar .work-legend{gap:4px!important;padding:6px!important}
+ #workcalendar .work-legend span{font-size:8px!important}
+}
 </style>
 </body></html>
 
