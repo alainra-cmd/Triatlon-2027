@@ -327,15 +327,15 @@ header .stats{display:none!important}
 @media(prefers-reduced-motion:reduce){.six-metric-grid .status-tile{transition:none!important}}
 </style>
 <style id="compact-navigation-metrics-spacing">
-/* Ajuste real del espacio: el contenido comienza justo al terminar la navegación fija */
-body{padding-top:302px!important}
+/* La navegación fija ocupa el espacio superior; todas las pestañas arrancan justo debajo */
+body{padding-top:346px!important}
 main{padding-top:0!important}
 .panel.active{margin-top:0!important;padding-top:0!important}
 .six-metric-grid{margin:0 0 7px!important}
-#map.panel,#myraces.panel,#workcalendar.panel{padding-top:0!important}
 @media(max-width:650px){
- body{padding-top:270px!important}
+ body{padding-top:307px!important}
  main{padding-top:0!important}
+ .panel.active{margin-top:0!important;padding-top:0!important}
  .six-metric-grid{margin:0 0 7px!important}
 }
 </style>
