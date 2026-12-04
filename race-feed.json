@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:03:59.295380+00:00",
+  "generatedAt": "2026-12-04T20:12:31.936820+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 15,
@@ -3958,7 +3958,7 @@
       "id": "addon-sport",
       "name": "Add On Sport · Eventos e inscripciones",
       "status": "error",
-      "message": "525 Server Error: <none> for url: https://www.addonsport.com/",
+      "message": "521 Server Error: <none> for url: https://www.addonsport.com/",
       "pages": 0,
       "events": 0
     },
@@ -3966,10 +3966,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
+      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 12,
       "events": 29,
-      "failedLinks": 0
+      "failedLinks": 1
     },
     {
       "id": "andalucia",
