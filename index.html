@@ -310,6 +310,7 @@ nav.main-navigation button.active{background:linear-gradient(110deg,#087db5,#075
  </div>
  <details class="race-filter-panel" id="raceFilterPanel">
   <summary><span>Filtros de pruebas</span><span class="filter-summary-hint">7 criterios</span></summary>
+  <div class="filter-clear-row"><button type="button" id="clearRaceFilters" class="filter-clear-btn" hidden aria-label="Borrar todos los filtros" title="Borrar filtros">×</button></div>
   <div class="toolbar compact race-filter-grid">
    <select id="typeFilter" aria-label="Disciplina"><option value="">Triatlón y duatlón</option><option>Triatlón</option><option>Duatlón</option></select>
    <select id="distanceFilter" aria-label="Distancia"><option value="">Todas las distancias</option><option value="Supersprint">Supersprint</option><option value="Sprint">Sprint</option><option value="Olímpica">Olímpica</option><option value="Media distancia">Media distancia</option><option value="Larga distancia">Larga distancia</option><option value="Cross">Cross</option><option value="Otras">Otras</option></select>
@@ -576,6 +577,9 @@ function render(){
  document.getElementById('soldOutCount').textContent=data.events.filter(e=>e.availability==='Agotadas').length;
  let type=document.getElementById('typeFilter').value,franchise=document.getElementById('franchiseFilter').value,flt=document.getElementById('interestFilter').value,af=document.getElementById('availabilityFilter').value,q=document.getElementById('search').value.toLowerCase(),dist=document.getElementById('distanceFilter').value,region=document.getElementById('communityFilter').value;
  let month=document.getElementById('monthFilter').value;
+ const activeFilters=[type,franchise,flt,af,dist,region,month,q].some(v=>String(v||'').trim()!=='');
+ const clearFiltersButton=document.getElementById('clearRaceFilters');
+ if(clearFiltersButton)clearFiltersButton.hidden=!activeFilters;
  let ev=data.events.filter(e=>(!type||e.type===type)&&(!franchise||((e.franchise||(/challenge/i.test(e.name)?'Challenge':/ironman/i.test(e.name)?'IRONMAN':''))===franchise))&&(!flt||(flt==='interested'?e.interested:e.registered))&&(!af||e.availability===af)&&(!dist||distanceGroup(e)===dist)&&(!region||communityFor(e)===region)&&(!month||(e.date||'').slice(5,7)===month)&&(`${e.name} ${e.place} ${e.distance}`.toLowerCase().includes(q))).sort(compareEventDate);
  document.getElementById('eventCount').textContent=ev.length;document.getElementById('filteredCountLabel').textContent=ev.length===data.events.length?'Mostrando todas las pruebas ('+data.events.length+')':'De '+data.events.length+' pruebas coincidentes · '+data.events.length+' de '+data.events.length+' total';
  document.getElementById('eventList').innerHTML=ev.length?ev.map(e=>`<article class="card event-card ${e.availability==='Plazas disponibles'?'open':e.availability==='Agotadas'?'sold':e.availability==='Lista de espera'?'wait':''}">
@@ -843,6 +847,7 @@ document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()
 
 
 ['typeFilter','franchiseFilter','monthFilter','distanceFilter','communityFilter','interestFilter','availabilityFilter','search'].forEach(id=>{const el=document.getElementById(id);if(el){el.addEventListener('input',render);el.addEventListener('change',render);}});
+ document.getElementById('clearRaceFilters')?.addEventListener('click',()=>{['typeFilter','distanceFilter','communityFilter','franchiseFilter','monthFilter','interestFilter','availabilityFilter','search'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});render();});
 document.addEventListener('change',e=>{if(e.target.dataset.mark){let x=data.events.find(x=>x.id===e.target.dataset.id);if(x){x[e.target.dataset.mark]=e.target.checked;if(e.target.dataset.mark==='registered'&&e.target.checked)x.interested=true;save()}}});
 document.addEventListener('click',e=>{
  let edit=e.target.closest('[data-edit]');if(edit)openEvent(edit.dataset.edit);
@@ -1169,6 +1174,13 @@ render();checkReminders();{const prev=data.lastStatusAttemptAt;const label=docum
  });
 })();
 </script>
+
+<style id="race-filter-clear-button">
+.filter-clear-row{display:flex;justify-content:flex-end;padding:0 8px 5px;min-height:0}
+.filter-clear-btn{width:25px;height:25px;min-width:25px;padding:0!important;border:1px solid #e05b68!important;border-radius:50%!important;background:#48202b!important;color:#ffdce2!important;font-size:19px!important;font-weight:800;line-height:1!important;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 2px 7px #0004}
+.filter-clear-btn[hidden]{display:none!important}
+.filter-clear-btn:active{transform:scale(.92)}
+</style>
 </body></html>
 
 <style id="v161-header-photo-panels">
