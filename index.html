@@ -281,6 +281,34 @@ nav.main-navigation button.active{background:linear-gradient(110deg,#087db5,#075
 .community-flag{width:25px;height:17px;flex:0 0 25px;object-fit:cover;border-radius:2px;overflow:hidden;box-shadow:0 0 0 1px #ffffff45}
 .day-race-meta .province-badge{margin:2px 0}
 </style>
+<style id="premium-3d-header-depth">
+/* Efecto 3D premium: marco interior, luz superior y sombras por capas */
+header{
+ border:1px solid rgba(108,210,239,.38)!important;
+ box-shadow:
+  0 16px 34px rgba(0,0,0,.62),
+  0 5px 16px rgba(0,0,0,.42),
+  inset 0 1px 0 rgba(255,255,255,.32),
+  inset 0 -22px 34px rgba(0,0,0,.48)!important;
+}
+header::before{
+ content:"";
+ position:absolute;
+ inset:0;
+ z-index:1;
+ pointer-events:none;
+ border-radius:inherit;
+ background:
+  linear-gradient(135deg,rgba(74,210,239,.18) 0%,transparent 23%,transparent 72%,rgba(255,145,55,.16) 100%),
+  linear-gradient(180deg,rgba(255,255,255,.12) 0%,transparent 18%,transparent 65%,rgba(0,0,0,.30) 100%);
+ box-shadow:
+  inset 0 0 0 1px rgba(255,255,255,.16),
+  inset 0 10px 24px rgba(255,255,255,.06),
+  inset 0 -18px 28px rgba(0,0,0,.34);
+}
+header .stats{z-index:2!important}
+header .app-version{z-index:3!important}
+</style>
 </head>
 <body>
 <header>
