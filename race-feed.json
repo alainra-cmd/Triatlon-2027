@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:40:51.651804+00:00",
+  "generatedAt": "2026-12-05T13:21:42.305752+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 15,
@@ -3958,7 +3958,7 @@
       "id": "addon-sport",
       "name": "Add On Sport · Eventos e inscripciones",
       "status": "error",
-      "message": "525 Server Error: <none> for url: https://www.addonsport.com/",
+      "message": "521 Server Error: <none> for url: https://www.addonsport.com/",
       "pages": 0,
       "events": 0
     },
@@ -3966,10 +3966,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
+      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 12,
       "events": 29,
-      "failedLinks": 0
+      "failedLinks": 1
     },
     {
       "id": "andalucia",
@@ -4010,10 +4010,10 @@
       "id": "canarias",
       "name": "Federación Canaria",
       "status": "needs_review",
-      "message": "Se han consultado 13 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
-      "pages": 13,
+      "message": "Se han consultado 12 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /en/klfeaturesk/identity-theft-prevention: 404 Client Error: Not Found for url: https://www.fecantri.org/en/klfeaturesk/identity-thef",
+      "pages": 12,
       "events": 0,
-      "failedLinks": 0
+      "failedLinks": 1
     },
     {
       "id": "cantabria",
