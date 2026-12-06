@@ -1408,3 +1408,24 @@ header .stat span{color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.85)!imp
  #workcalendar .legend-swatch{width:17px!important;height:17px!important;flex-basis:17px!important}
 }
 </style>
+
+<style id="calendar-dayoff-white-fix">
+/* Los días libres deben verse blancos, no oscuros. */
+#workcalendar .work-month-grid .work-day.day-off,
+#workcalendar .work-month-grid .work-day.day-off:hover,
+#workcalendar .work-month-grid .work-day.day-off:focus{
+ background:#ffffff!important;
+ background-image:none!important;
+ border-color:#a9d8f1!important;
+ color:#123b59!important;
+}
+#workcalendar .work-month-grid .work-day.day-off .work-day-number,
+#workcalendar .work-month-grid .work-day.day-off .work-day-race{
+ color:#123b59!important;
+}
+#workcalendar .work-legend .legend-swatch.day-off{
+ background:#ffffff!important;
+ background-image:none!important;
+ border-color:#a9d8f1!important;
+}
+</style>
