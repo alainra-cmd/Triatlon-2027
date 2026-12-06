@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:27:53.999329+00:00",
+  "generatedAt": "2026-12-06T13:14:20.673841+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 15,
@@ -3958,7 +3958,7 @@
       "id": "addon-sport",
       "name": "Add On Sport · Eventos e inscripciones",
       "status": "error",
-      "message": "521 Server Error: <none> for url: https://www.addonsport.com/",
+      "message": "525 Server Error: <none> for url: https://www.addonsport.com/",
       "pages": 0,
       "events": 0
     },
