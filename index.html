@@ -754,7 +754,7 @@ function renderWorkCalendar(){
   const cells=Array.from({length:firstWeekday},()=>'<span class="work-day empty-cell" aria-hidden="true"></span>');
   for(let day=1;day<=dayCount;day++){
    const date=`2027-${String(workCalendarMonth+1).padStart(2,'0')}-${String(day).padStart(2,'0')}`;
-   const shift=workByDate.get(date),type=shift?normalizeWorkType(shift.type):'',events=eventsByDate.get(date)||[];
+   const shift=workByDate.get(date),type=shift?normalizeWorkType(shift.type):'free',events=eventsByDate.get(date)||[];
    const cls=type==='work'?'day-work':(events.length?'race-free':(type==='x'?'shift-x':(['free','vacation'].includes(type)?'day-off':'day-empty')));
    const raceText=events.length?`<span class="work-day-race">${esc(events.length>1?`${events.length} pruebas`:events[0].name)}</span>`:'';
    const state=shift?(shift.label||({free:'Día libre',vacation:'Vacaciones',work:'Jornada de trabajo',x:'Día X'}[type])):'Sin dato laboral';
