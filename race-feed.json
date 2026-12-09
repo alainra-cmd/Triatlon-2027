@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:36:35.860690+00:00",
+  "generatedAt": "2026-12-09T14:00:29.187646+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 16,
@@ -553,6 +553,22 @@
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios",
       "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
+    },
+    {
+      "id": "extremadura-693ce53e6eb235",
+      "name": "II DUATLÓN VILLAFRANCA DE LOS BARROS",
+      "date": "2027-02-21",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonextremadura.com/events/ii-duatlon-villafranca-de-los-barros-2/",
+      "sourceUrl": "https://triatlonextremadura.com/",
+      "sourceName": "Federación Extremeña",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
       "id": "cataluna-d34983327cb7d8",
@@ -1232,6 +1248,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "extremadura-ca47813bd77b98",
+      "name": "XIX TRIATLÓN SPRINT \"CIUDAD DE CORIA\"",
+      "date": "2027-04-18",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonextremadura.com/events/xix-triatlon-sprint-ciudad-de-coria/",
+      "sourceUrl": "https://triatlonextremadura.com/",
+      "sourceName": "Federación Extremeña",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "fetri-2027-calendar-cb753c3a3fe81b",
       "name": "Copa de Europa de Triatlón Torremolinos",
       "date": "2027-04-24",
@@ -1292,6 +1324,22 @@
       "url": "http://www.google.com/calendar/event?\n\n\t\taction=TEMPLATE\n\n\t\t&text=XV INTERNATIONAL INFINITRI 113 TRIATHLON PEÑÍSCOLA\n\t\t&dates=20270425T080000/20270425T100000\n\t\t&location=Avenida del Mar, 32, PEÑÍSCOLA\n\t\t&trp=false\n\n\t\t&sprop=name:triatlocv.org",
       "sourceUrl": "https://www.triatlocv.org/",
       "sourceName": "Federació Comunitat Valenciana",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "extremadura-0b3c1e8ae21c3a",
+      "name": "IV TRIATLÓN CROS MIRABEL PUERTA DE MONFRAGÜE",
+      "date": "2027-04-25",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonextremadura.com/events/iv-triatlon-cros-mirabel-puerta-de-monfrague/",
+      "sourceUrl": "https://triatlonextremadura.com/",
+      "sourceName": "Federación Extremeña",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -1942,6 +1990,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "extremadura-ace3a76777f61d",
+      "name": "VI TRIATLON PLAYA DE PELOCHE",
+      "date": "2027-05-30",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonextremadura.com/events/vi-triatlon-playa-de-peloche/",
+      "sourceUrl": "https://triatlonextremadura.com/",
+      "sourceName": "Federación Extremeña",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "cataluna-a0b711f05b5773",
       "name": "XXVII TRIATLÓ VILANOVA I LA GELTRÚ",
       "date": "2027-05-30",
@@ -2338,6 +2402,22 @@
       "url": "https://findmytris.com/events/im-austria",
       "sourceUrl": "https://findmytris.com/races/continent/europe",
       "sourceName": "IRONMAN · Directorio europeo de contraste",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "extremadura-08cffd2d782b95",
+      "name": "V TRIATLÓN DE VILLANUEVA DE LA SERENA",
+      "date": "2027-06-13",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonextremadura.com/events/v-triatlon-de-villanueva-de-la-serena/",
+      "sourceUrl": "https://triatlonextremadura.com/",
+      "sourceName": "Federación Extremeña",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -3404,6 +3484,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "extremadura-324774d7ebc8d0",
+      "name": "XVIII TRIATLÓN CIUDAD DE PLASENCIA",
+      "date": "2027-09-12",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonextremadura.com/events/xviii-triatlon-ciudad-de-plasencia/",
+      "sourceUrl": "https://triatlonextremadura.com/",
+      "sourceName": "Federación Extremeña",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "murcia-840f87049dc2de",
       "name": "Acuatlón Santomera",
       "date": "2027-09-18",
@@ -3757,6 +3853,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "extremadura-1b70072f894400",
+      "name": "XI DUATLÓN VILLA DE MORALEJA",
+      "date": "2027-10-17",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonextremadura.com/events/xi-duatlon-villa-de-moraleja/",
+      "sourceUrl": "https://triatlonextremadura.com/",
+      "sourceName": "Federación Extremeña",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "ironman-directory-1eb7508de537c5",
       "name": "IRONMAN 70.3 Cascais Portugal",
       "date": "2027-10-23",
@@ -3919,6 +4031,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "extremadura-4059ca2f171790",
+      "name": "XII DUATLÓN CROS \"VILLA DE MONTIJO\"",
+      "date": "2027-11-14",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonextremadura.com/events/xii-duatlon-cros-villa-de-montijo/",
+      "sourceUrl": "https://triatlonextremadura.com/",
+      "sourceName": "Federación Extremeña",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "cataluna-5532b5023214f8",
       "name": "DUATLÓ CROSS DE CORNELLÀ",
       "date": "2027-11-21",
@@ -4004,10 +4132,10 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
-      "pages": 12,
+      "message": "Extracción completada Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
+      "pages": 10,
       "events": 1,
-      "failedLinks": 1
+      "failedLinks": 3
     },
     {
       "id": "world-triathlon",
@@ -4022,7 +4150,7 @@
       "id": "addon-sport",
       "name": "Add On Sport · Eventos e inscripciones",
       "status": "error",
-      "message": "521 Server Error: <none> for url: https://www.addonsport.com/",
+      "message": "525 Server Error: <none> for url: https://www.addonsport.com/",
       "pages": 0,
       "events": 0
     },
@@ -4030,10 +4158,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
+      "message": "Extracción completada Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 11,
       "events": 29,
-      "failedLinks": 0
+      "failedLinks": 2
     },
     {
       "id": "andalucia",
@@ -4130,7 +4258,7 @@
       "status": "ok",
       "message": "Extracción completada",
       "pages": 3,
-      "events": 1,
+      "events": 9,
       "failedLinks": 0
     },
     {
