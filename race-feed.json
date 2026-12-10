@@ -1,26 +1,10 @@
 {
-  "generatedAt": "2026-12-09T14:00:29.187646+00:00",
+  "generatedAt": "2026-12-10T01:56:46.725916+00:00",
   "season": 2027,
   "sourceCount": 29,
-  "successfulSources": 16,
-  "failedSources": 3,
+  "successfulSources": 15,
+  "failedSources": 4,
   "events": [
-    {
-      "id": "challenge-europe-a59407935cc986",
-      "name": "Turku",
-      "date": "",
-      "place": "Turku",
-      "country": "Finland",
-      "type": "Triatlón",
-      "distance": "Middle distance, Junior Challenge, Super sprint distance",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_triathlon=middle-distance",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
-      "dateStatus": "Fecha pendiente de confirmación",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
     {
       "id": "andalucia-8fb80ac8a3e31a",
       "name": "VIII Gala del Triatlón Onubense 2026 en La Rábida (Palos de la Frontera)",
@@ -215,6 +199,38 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "cyl-74ab573769f92d",
+      "name": "Detalles",
+      "date": "2027-01-23",
+      "place": "Localidad por confirmar",
+      "country": "Portugal",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatloncastillayleon.com/eventos/categoria/duprox/",
+      "sourceUrl": "https://www.triatloncastillayleon.com/",
+      "sourceName": "Federación Castilla y León",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "cyl-3808aabacf71e5",
+      "name": "TOMA DE TIEMPOS OFICIAL CYL 2027 (VALLADOLID)",
+      "date": "2027-01-23",
+      "place": "Localidad por confirmar",
+      "country": "Portugal",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatloncastillayleon.com/eventos/",
+      "sourceUrl": "https://www.triatloncastillayleon.com/",
+      "sourceName": "Federación Castilla y León",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "fetri-2027-calendar-275729b0f5c225",
       "name": "Clasificatorio Duatlón de Carnavales Águilas",
       "date": "2027-01-24",
@@ -329,6 +345,38 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "cyl-35a56e123e9810",
+      "name": "DUATLÓN SPRINT Y DUATLÓN DE MENORES DE LANGA DE DUERO (SORIA) · CPTO. CYL DE DUATLÓN SPRINT",
+      "date": "2027-02-06",
+      "place": "Localidad por confirmar",
+      "country": "Portugal",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatloncastillayleon.com/eventos/",
+      "sourceUrl": "https://www.triatloncastillayleon.com/",
+      "sourceName": "Federación Castilla y León",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "cyl-23ef46f3157839",
+      "name": "Detalles",
+      "date": "2027-02-06",
+      "place": "Localidad por confirmar",
+      "country": "Portugal",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatloncastillayleon.com/eventos/categoria/duprox/",
+      "sourceUrl": "https://www.triatloncastillayleon.com/",
+      "sourceName": "Federación Castilla y León",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "cataluna-35500474fedd7f",
       "name": "TRIRELAY DUATLÓ JOVE",
       "date": "2027-02-06",
@@ -409,6 +457,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "cyl-c4a265c3d03a76",
+      "name": "CPTO. DE ESPAÑA DE DUATLÓN MEDIA DISTANCIA · ALMAZÁN (SORIA)",
+      "date": "2027-02-14",
+      "place": "PARQUE DE LA ARBOLADA ALMAZAN , SORIA España + Google Map",
+      "country": "Portugal",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatloncastillayleon.com/eventos/",
+      "sourceUrl": "https://www.triatloncastillayleon.com/",
+      "sourceName": "Federación Castilla y León",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "fetri-2027-calendar-5f83a6361c8140",
       "name": "Campeonato de España de Duatlón Media Distancia Almazán",
       "date": "2027-02-14",
@@ -420,6 +484,22 @@
       "url": "https://triatlon.org/noticias/fetri-lanza-el-calendario-de-competiciones-nacionales-e-internacionales-en-el-ano-2027/",
       "sourceUrl": "https://triatlon.org/noticias/fetri-lanza-el-calendario-de-competiciones-nacionales-e-internacionales-en-el-ano-2027/",
       "sourceName": "FETRI · Calendario nacional e internacional 2027",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "cyl-fe41c8b1bbe0d0",
+      "name": "Detalles",
+      "date": "2027-02-14",
+      "place": "PARQUE DE LA ARBOLADA ALMAZAN , SORIA España + Google Map",
+      "country": "Portugal",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatloncastillayleon.com/eventos/categoria/duprox/",
+      "sourceUrl": "https://www.triatloncastillayleon.com/",
+      "sourceName": "Federación Castilla y León",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -483,6 +563,38 @@
       "distance": "Por confirmar",
       "franchise": "",
       "url": "https://www.triatloncastillayleon.com/evento/duatlon-cross-%c2%b7-duatlon-de-promocion-y-duatlon-de-menores-de-cuellar-segovia/",
+      "sourceUrl": "https://www.triatloncastillayleon.com/",
+      "sourceName": "Federación Castilla y León",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "cyl-2e5420369a02ef",
+      "name": "DUATLÓN CROSS · DUATLÓN DE PROMOCIÓN Y DUATLÓN DE MENORES DE CUÉLLAR (SEGOVIA) · CPTO. CYL DE DUATLÓN CROSS",
+      "date": "2027-02-20",
+      "place": "Localidad por confirmar",
+      "country": "Portugal",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatloncastillayleon.com/eventos/",
+      "sourceUrl": "https://www.triatloncastillayleon.com/",
+      "sourceName": "Federación Castilla y León",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "cyl-912083b3d43955",
+      "name": "Detalles",
+      "date": "2027-02-20",
+      "place": "Localidad por confirmar",
+      "country": "Portugal",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatloncastillayleon.com/eventos/categoria/duprox/",
       "sourceUrl": "https://www.triatloncastillayleon.com/",
       "sourceName": "Federación Castilla y León",
       "dateStatus": "Pendiente de verificar",
@@ -1136,22 +1248,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "challenge-europe-ac151d3401b10f",
-      "name": "Mogán-Gran Canaria",
-      "date": "2027-04-17",
-      "place": "Gran Canaria",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "100 distance, Standard distance",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_continent=europe",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "valencia-abd480701c84ff",
       "name": "Sábado 17/04/2027 – VIII TRIATLON OLÍMPICO NO DRAFTING CANET DE BERENGUER",
       "date": "2027-04-17",
@@ -1570,22 +1666,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "challenge-europe-c19397405ae5d8",
-      "name": "Salou-Costa Daurada",
-      "date": "2027-05-09",
-      "place": "Salou",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "100 distance, Fun run, Standard distance",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_continent=europe",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "galicia-a56c75bb474115",
       "name": "Triatlón Estrada Sprint/Popular Oficial",
       "date": "2027-05-09",
@@ -1748,22 +1828,6 @@
       "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
-      "id": "challenge-europe-e846a676e2e097",
-      "name": "Cesenatico",
-      "date": "2027-05-16",
-      "place": "Cesenatico",
-      "country": "Italy",
-      "type": "Triatlón",
-      "distance": "100 distance, Junior Challenge, Sprint distance",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_triathlon=junior-challenge",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "cataluna-3c9134cab24d1f",
       "name": "V TRIATLÓ INFANTIL VILA DE RIPOLLET - ANYS 2012 AL 2023",
       "date": "2027-05-16",
@@ -1872,22 +1936,6 @@
       "url": "https://findmytris.com/events/im703-st-poelten",
       "sourceUrl": "https://findmytris.com/races/continent/europe",
       "sourceName": "IRONMAN · Directorio europeo de contraste",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "challenge-europe-9a059100d5c44d",
-      "name": "The Championship",
-      "date": "2027-05-23",
-      "place": "Šamorín",
-      "country": "Slovakia",
-      "type": "Triatlón",
-      "distance": "100 distance, Junior Challenge, Kids run, Sprint distance, Standard distance, Tr",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_triathlon=junior-challenge",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -2471,22 +2519,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "challenge-europe-59e33266ab66f9",
-      "name": "Gdańsk",
-      "date": "2027-06-20",
-      "place": "Gdańsk",
-      "country": "Poland",
-      "type": "Triatlón",
-      "distance": "100 distance, Junior Challenge, Sprint distance, Womens run",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_triathlon=junior-challenge",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "galicia-20c917b8c746bd",
       "name": "II Triatlón Lagoa As Pontes",
       "date": "2027-06-20",
@@ -2649,22 +2681,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "challenge-europe-1b2965be4680ff",
-      "name": "Kaiserwinkl-Walchsee",
-      "date": "2027-06-27",
-      "place": "Walchsee",
-      "country": "Austria",
-      "type": "Triatlón",
-      "distance": "100 distance, Aqua bike, Fun run, Junior Challenge",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_triathlon=junior-challenge",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "ironman-europe-b38d2147e0b017",
       "name": "Mainova IRONMAN Frankfurt European Championship",
       "date": "2027-06-27",
@@ -2740,22 +2756,6 @@
       "url": "https://findmytris.com/events/im-switzerland",
       "sourceUrl": "https://findmytris.com/races/continent/europe",
       "sourceName": "IRONMAN · Directorio europeo de contraste",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "challenge-europe-ebb1cea1c8631d",
-      "name": "Roth",
-      "date": "2027-07-04",
-      "place": "Roth",
-      "country": "Germany",
-      "type": "Triatlón",
-      "distance": "Long distance",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_triathlon=long-distance",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -3387,22 +3387,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "challenge-europe-5fbadc6e4be033",
-      "name": "Almere-Amsterdam",
-      "date": "2027-09-11",
-      "place": "Almere",
-      "country": "Netherlands",
-      "type": "Triatlón",
-      "distance": "Long distance, Middle distance, Aqua bike, Junior Challenge, Kids run, Run, Supe",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_triathlon=middle-distance",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "murcia-a41dbc2eb56b32",
       "name": "Acuatlón Mazarrón",
       "date": "2027-09-12",
@@ -3709,22 +3693,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "challenge-europe-88d8e064a03ae2",
-      "name": "Vieux Boucau",
-      "date": "2027-10-02",
-      "place": "Vieux-Boucau-les-Bains",
-      "country": "France",
-      "type": "Triatlón",
-      "distance": "100 distance, Junior Challenge, Sprint distance, Standard distance",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_triathlon=junior-challenge",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "ironman-directory-08ff684c88c11e",
       "name": "IRONMAN Calella-Barcelona",
       "date": "2027-10-03",
@@ -3800,22 +3768,6 @@
       "url": "https://triatlon.org/noticias/fetri-lanza-el-calendario-de-competiciones-nacionales-e-internacionales-en-el-ano-2027/",
       "sourceUrl": "https://triatlon.org/noticias/fetri-lanza-el-calendario-de-competiciones-nacionales-e-internacionales-en-el-ano-2027/",
       "sourceName": "FETRI · Calendario nacional e internacional 2027",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "challenge-europe-37901270470715",
-      "name": "Peguera-Mallorca",
-      "date": "2027-10-16",
-      "place": "Mallorca",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "100 distance, Junior Challenge, Kids run, Womens run",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_triathlon=junior-challenge",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -3916,22 +3868,6 @@
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios",
       "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
-      "id": "challenge-europe-d3008b4fab0b75",
-      "name": "Forte Village",
-      "date": "2027-10-24",
-      "place": "Sardinia",
-      "country": "Italy",
-      "type": "Triatlón",
-      "distance": "100 distance, Aqua bike, Junior Challenge, Sprint distance",
-      "franchise": "Challenge",
-      "url": "https://challengefamily.com/races/?_triathlon=junior-challenge",
-      "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
-      "sourceName": "Challenge Family · Europa",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
       "id": "clm-a1b4eac9cf3d85",
@@ -4132,10 +4068,10 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
-      "pages": 10,
+      "message": "Extracción completada Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
+      "pages": 12,
       "events": 1,
-      "failedLinks": 3
+      "failedLinks": 1
     },
     {
       "id": "world-triathlon",
@@ -4158,10 +4094,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
-      "pages": 11,
+      "message": "Extracción completada",
+      "pages": 13,
       "events": 29,
-      "failedLinks": 2
+      "failedLinks": 0
     },
     {
       "id": "andalucia",
@@ -4231,7 +4167,7 @@
       "status": "ok",
       "message": "Extracción completada",
       "pages": 13,
-      "events": 4,
+      "events": 12,
       "failedLinks": 0
     },
     {
@@ -4372,11 +4308,10 @@
     {
       "id": "challenge-europe",
       "name": "Challenge Family · Europa",
-      "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
-      "events": 12,
-      "failedLinks": 0
+      "status": "error",
+      "message": "523 Server Error: <none> for url: https://challengefamily.com/races/?_continent=europe",
+      "pages": 0,
+      "events": 0
     },
     {
       "id": "web-discovery",
