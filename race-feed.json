@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T06:01:03.167865+00:00",
+  "generatedAt": "2026-12-12T06:04:12.644404+00:00",
   "season": 2027,
   "sourceCount": 29,
-  "successfulSources": 16,
+  "successfulSources": 17,
   "failedSources": 3,
   "events": [
     {
@@ -18,6 +18,22 @@
       "sourceUrl": "https://challengefamily.com/races/?_continent=europe",
       "sourceName": "Challenge Family · Europa",
       "dateStatus": "Fecha pendiente de confirmación",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "andalucia-5ad5e18eae33f0",
+      "name": "Todos los premios de este circuito serán entregados en la Gala Anual de la Delegación Onubense de la Federación Andaluza de Triatlón . Esta ya tiene l",
+      "date": "2027-01-09",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonandalucia.org/noticias/tres-pruebas-por-la-costa-onubense-marcan-la-tonica-del-viii-circuito-provincial-de-triatlon-diputacion-de-huelva-2026/",
+      "sourceUrl": "https://triatlonandalucia.org/",
+      "sourceName": "Federación Andaluza",
+      "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
     },
@@ -441,6 +457,38 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "cantabria-e45ae8f9038558",
+      "name": "Campeonato de España de Triatlón de Invierno",
+      "date": "2027-02-07",
+      "place": "Localidad por confirmar",
+      "country": "Portugal",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "tel:+34600632339",
+      "sourceUrl": "https://fetricantabria.com/",
+      "sourceName": "Federación Cántabra",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "cantabria-e4496f7161d152",
+      "name": "Campeonato de España de Triatlón de Invierno – Reinosa – Alto Campoo 2027",
+      "date": "2027-02-07",
+      "place": "Localidad por confirmar",
+      "country": "Spain",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://fetricantabria.com/evento/campeonato-de-espana-de-triatlon-de-invierno-reinosa-alto-campoo-2027/",
+      "sourceUrl": "https://fetricantabria.com/",
+      "sourceName": "Federación Cántabra",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "madrid-0f74939bc6ae1e",
       "name": "DUATLÓN DE VALDEBEBAS – CAMPEONATO DE MADRID DE DUATLÓN SPRINT",
       "date": "2027-02-07",
@@ -457,6 +505,38 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "cantabria-06e1a2524d0b85",
+      "name": "December 2026",
+      "date": "2027-02-07",
+      "place": "Localidad por confirmar",
+      "country": "Spain",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://fetricantabria.com/evento/iv-duatlon-de-invierno-alto-campoo-cantur/",
+      "sourceUrl": "https://fetricantabria.com/",
+      "sourceName": "Federación Cántabra",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "cantabria-1c5ec034664b03",
+      "name": "Events",
+      "date": "2027-02-07",
+      "place": "Localidad por confirmar",
+      "country": "Spain",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://fetricantabria.com/calendariocompeticiones/list/",
+      "sourceUrl": "https://fetricantabria.com/",
+      "sourceName": "Federación Cántabra",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "andalucia-f1f0e417999331",
       "name": "Gala del Triatlón Andaluz 2026 en Écija (Sevilla)",
       "date": "2027-02-07",
@@ -468,6 +548,22 @@
       "url": "https://triatlonandalucia.org/actividades-fatri/gala-del-triatlon-andaluz-2026-en-ecija-sevilla/",
       "sourceUrl": "https://triatlonandalucia.org/",
       "sourceName": "Federación Andaluza",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "cantabria-97492edd8e04ef",
+      "name": "Modo texto ================================================ --> Federación Española de Triatlón — Calendario 2027 Campeonato de España de Triatlón de",
+      "date": "2027-02-07",
+      "place": "Localidad por confirmar",
+      "country": "Spain",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://fetricantabria.com/calendariocompeticiones/",
+      "sourceUrl": "https://fetricantabria.com/",
+      "sourceName": "Federación Cántabra",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -677,6 +773,22 @@
       "url": "https://www.triatloncastillayleon.com/eventos/categoria/duprox/",
       "sourceUrl": "https://www.triatloncastillayleon.com/",
       "sourceName": "Federación Castilla y León",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "andalucia-0ae8f95a60f161",
+      "name": "Gala del Triatlón Gaditano 2026 en Rota",
+      "date": "2027-02-20",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonandalucia.org/actividades-fatri/gala-del-triatlon-gaditano-2026-en-rota/",
+      "sourceUrl": "https://triatlonandalucia.org/",
+      "sourceName": "Federación Andaluza",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -4468,10 +4580,10 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
-      "pages": 12,
+      "message": "Extracción completada Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
+      "pages": 10,
       "events": 1,
-      "failedLinks": 1
+      "failedLinks": 3
     },
     {
       "id": "world-triathlon",
@@ -4486,7 +4598,7 @@
       "id": "addon-sport",
       "name": "Add On Sport · Eventos e inscripciones",
       "status": "error",
-      "message": "521 Server Error: <none> for url: https://www.addonsport.com/",
+      "message": "525 Server Error: <none> for url: https://www.addonsport.com/",
       "pages": 0,
       "events": 0
     },
@@ -4494,10 +4606,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
-      "pages": 11,
+      "message": "Extracción completada Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 10,
       "events": 29,
-      "failedLinks": 2
+      "failedLinks": 3
     },
     {
       "id": "andalucia",
@@ -4505,7 +4617,7 @@
       "status": "ok",
       "message": "Extracción completada",
       "pages": 13,
-      "events": 4,
+      "events": 6,
       "failedLinks": 0
     },
     {
@@ -4546,10 +4658,10 @@
     {
       "id": "cantabria",
       "name": "Federación Cántabra",
-      "status": "needs_review",
-      "message": "Se han consultado 5 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
-      "pages": 5,
-      "events": 0,
+      "status": "ok",
+      "message": "Extracción completada",
+      "pages": 7,
+      "events": 5,
       "failedLinks": 0
     },
     {
