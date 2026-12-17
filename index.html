@@ -373,31 +373,7 @@ nav.main-navigation.icon-only-navigation button:focus-visible{outline:3px solid 
 @media(prefers-reduced-motion:reduce){nav.main-navigation.icon-only-navigation button{transition:none!important}}
 </style>
 </style>
-<style id="v168-header-image-layout">
-/* Mostrar desde el primer pintado la foto elegida y conservar su proporción completa. */
-header{
- background-image:linear-gradient(180deg,rgba(4,12,22,.08),rgba(4,12,22,.30)),var(--header-photo)!important;
- background-position:center center!important;
- background-size:cover,contain!important;
- background-repeat:no-repeat!important;
- background-color:#071522!important;
-}
-header::before{
- content:"";
- position:absolute;
- inset:-14px;
- z-index:0;
- background-image:var(--header-photo);
- background-position:center center;
- background-size:cover;
- background-repeat:no-repeat;
- filter:blur(14px);
- opacity:.78;
- transform:scale(1.06);
- pointer-events:none;
-}
-header .stats{z-index:2!important}
-</style>
+
 <script id="random-triathlon-header-photo">
 (function(){
  var photos=[
@@ -1466,4 +1442,30 @@ header .stat span{color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.85)!imp
  background-image:none!important;
  border-color:#a9d8f1!important;
 }
+</style>
+
+<style id="v168-header-image-layout">
+/* Mostrar desde el primer pintado la foto elegida y conservar su proporción completa. */
+header{
+ background-image:linear-gradient(180deg,rgba(4,12,22,.08),rgba(4,12,22,.30)),var(--header-photo)!important;
+ background-position:center center!important;
+ background-size:cover,contain!important;
+ background-repeat:no-repeat!important;
+ background-color:#071522!important;
+}
+header::before{
+ content:"";
+ position:absolute;
+ inset:-14px;
+ z-index:0;
+ background-image:var(--header-photo);
+ background-position:center center;
+ background-size:cover;
+ background-repeat:no-repeat;
+ filter:blur(14px);
+ opacity:.78;
+ transform:scale(1.06);
+ pointer-events:none;
+}
+header .stats{z-index:2!important}
 </style>
