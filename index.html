@@ -1328,6 +1328,20 @@ render();checkReminders();{const prev=data.lastStatusAttemptAt;const label=docum
  #workcalendar .work-legend span{font-size:8px!important}
 }
 </style>
+<script id="random-triathlon-header-photo">
+(function(){
+  var photos=[
+    "cabecera-alain-triatlon-2027.jpg",
+    "https://github.com/user-attachments/assets/ee93362a-d35c-4366-82bb-e81a0756b904",
+    "https://github.com/user-attachments/assets/70bcd9d6-4f65-4020-9a10-59d10eb35f28"
+  ];
+  var header=document.querySelector("header");
+  if(header){
+    var selected=photos[Math.floor(Math.random()*photos.length)];
+    header.style.backgroundImage='url("'+selected+'")';
+  }
+})();
+</script>
 </body></html>
 
 <style id="v161-header-photo-panels">
