@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:28:36.415715+00:00",
+  "generatedAt": "2026-12-17T04:38:40.869422+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 15,
@@ -3972,10 +3972,10 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "needs_review",
-      "message": "Se han consultado 11 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /organizer/a7e9c49d-52ae-11f1-ab14-d843aeedbba0: HTTPSConnectionPool(host='competicion.triatlon.org', port=443): Max retries exceeded with ; /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
-      "pages": 11,
+      "message": "Se han consultado 9 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /organizer/a7e9c49d-52ae-11f1-ab14-d843aeedbba0: HTTPSConnectionPool(host='competicion.triatlon.org', port=443): Max retries exceeded with ",
+      "pages": 9,
       "events": 0,
-      "failedLinks": 2
+      "failedLinks": 4
     },
     {
       "id": "world-triathlon",
