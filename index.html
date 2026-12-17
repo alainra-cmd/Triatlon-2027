@@ -115,7 +115,7 @@ a{color:#35dff0}
 /* VERSION 13 · cabecera y navegación ancladas al viewport */
 :root{scroll-padding-top:310px}
 body{padding-top:315px!important;padding-bottom:24px!important}
-header{position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%!important;z-index:100!important;height:248px!important;min-height:248px!important;max-height:248px!important;padding:0!important;margin:0!important;overflow:hidden!important;border-radius:0 0 16px 16px!important;background-image:url("cabecera-alain-triatlon-2027.jpg")!important;background-position:center center!important;background-size:cover!important;background-repeat:no-repeat!important;transition:none!important;transform:none!important;will-change:auto!important;box-shadow:0 7px 22px #0009!important}
+header{position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%!important;z-index:100!important;height:248px!important;min-height:248px!important;max-height:248px!important;padding:0!important;margin:0!important;overflow:hidden!important;border-radius:0 0 16px 16px!important;background-image:url("cabecera-alain-triatlon-2027.jpg")!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;transition:none!important;transform:none!important;will-change:auto!important;box-shadow:0 7px 22px #0009!important}
 header .brand-lockup,header .top{display:none!important}
 header .stats{position:absolute!important;left:12px!important;right:12px!important;bottom:10px!important;margin:0!important;z-index:2!important}
 nav{position:fixed!important;top:248px!important;bottom:auto!important;left:0!important;right:0!important;width:100%!important;z-index:99!important;display:flex!important;gap:5px!important;overflow-x:auto!important;overflow-y:hidden!important;margin:0!important;padding:7px 8px!important;background:rgba(4,10,18,.98)!important;border-top:0!important;border-bottom:1px solid #24415b!important;border-radius:0 0 13px 13px!important;box-shadow:0 5px 16px #0008!important;backdrop-filter:blur(14px)!important}
@@ -1350,8 +1350,8 @@ render();checkReminders();{const prev=data.lastStatusAttemptAt;const label=docum
 }
 
 <style id="v168-header-photo-full-frame">
-/* Se elimina el encuadre contain que reducía la fotografía original. */
-header{background-image:var(--header-photo)!important;background-position:var(--header-photo-position,center 55%)!important;background-size:cover!important;background-repeat:no-repeat!important;background-color:#071522!important;isolation:auto!important}
+/* Ajuste exacto al rectángulo de cabecera: llenar todo el espacio aunque cambie ligeramente la proporción. */
+header{background-image:var(--header-photo)!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;background-color:#071522!important;isolation:auto!important}
 header::before,header::after{content:none!important;display:none!important}
 header .brand-lockup{position:absolute!important;top:14px!important;left:12px!important;right:12px!important;z-index:3!important;text-align:center!important;pointer-events:none!important}
 header .brand-lockup .athlete-name{color:#fff!important;text-shadow:0 2px 8px rgba(0,0,0,.9)!important}
@@ -1462,7 +1462,7 @@ header .stat span{color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.85)!imp
 </style>
 
 <style id="v168-header-image-layout">
-/* Anulación explícita de reglas antiguas: cada foto usa cover y su posición individual. */
-header{background-image:var(--header-photo)!important;background-position:var(--header-photo-position,center 55%)!important;background-size:cover!important;background-repeat:no-repeat!important;background-color:#071522!important}
+/* Regla final: las tres fotografías ocupan todo el ancho y alto de la cabecera. */
+header{background-image:var(--header-photo)!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;background-color:#071522!important}
 header::before,header::after{content:none!important;display:none!important}
 </style>
