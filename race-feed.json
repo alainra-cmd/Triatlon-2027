@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:03:15.768171+00:00",
+  "generatedAt": "2026-12-17T18:02:47.841169+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 17,
@@ -397,10 +397,10 @@
       "date": "2027-01-24",
       "place": "Localidad por confirmar",
       "country": "España",
-      "type": "Duatlón",
+      "type": "Triatlón",
       "distance": "Por confirmar",
       "franchise": "",
-      "url": "https://www.triatloncastillayleon.com/eventos/categoria/duprox/",
+      "url": "https://www.triatloncastillayleon.com/evento/curso-de-oficiales-nivel-1-enero-2027-nacional-y-autonomico/#ftcyl-info-22803-9c1f42",
       "sourceUrl": "https://www.triatloncastillayleon.com/",
       "sourceName": "Federación Castilla y León",
       "dateStatus": "Pendiente de verificar",
@@ -3914,6 +3914,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "cataluna-5174a3321b525c",
+      "name": "VIII CAMPUS INTERCLUBS",
+      "date": "2027-07-25",
+      "place": "PORQUERES",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatlo.org/competicions/informacio/?idcompeticio=270630",
+      "sourceUrl": "https://www.triatlo.org/competicions/?idany=2027&oficial=0",
+      "sourceName": "Federació Catalana",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "aragon-b92f2132a2e5fa",
       "name": "← Anterior ★ Cto VI TRIATLÓN SUPERSPRINT DE BIOTA - Cto. de Aragón de Triatlón Supersprint 2027 25 julio 2027",
       "date": "2027-07-25",
@@ -4541,6 +4557,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "cataluna-d7716e99b9fb78",
+      "name": "XI AQUATLÓ JOVE CNB",
+      "date": "2027-09-19",
+      "place": "BARCELONA",
+      "country": "España",
+      "type": "Acuatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatlo.org/competicions/informacio/?idcompeticio=270640",
+      "sourceUrl": "https://www.triatlo.org/competicions/?idany=2027&oficial=0",
+      "sourceName": "Federació Catalana",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "cataluna-f612863d24ae5e",
       "name": "AQUATLÓ JOVE PLATJA D'ARO",
       "date": "2027-09-25",
@@ -4781,6 +4813,38 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "cataluna-011167d031a1f4",
+      "name": "IRONCAT CURTA",
+      "date": "2027-10-16",
+      "place": "L'AMPOLLA",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatlo.org/competicions/informacio/?idcompeticio=270620",
+      "sourceUrl": "https://www.triatlo.org/competicions/?idany=2027&oficial=0",
+      "sourceName": "Federació Catalana",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "cataluna-6d41e1c4aeb05d",
+      "name": "IRONCAT MITJA",
+      "date": "2027-10-16",
+      "place": "L'AMPOLLA",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatlo.org/competicions/informacio/?idcompeticio=270610",
+      "sourceUrl": "https://www.triatlo.org/competicions/?idany=2027&oficial=0",
+      "sourceName": "Federació Catalana",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "challenge-europe-37901270470715",
       "name": "Peguera-Mallorca",
       "date": "2027-10-16",
@@ -4806,6 +4870,22 @@
       "distance": "Por confirmar",
       "franchise": "",
       "url": "https://www.triatlo.org/competicions/informacio/?idcompeticio=27110",
+      "sourceUrl": "https://www.triatlo.org/competicions/?idany=2027&oficial=0",
+      "sourceName": "Federació Catalana",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "cataluna-0796ace4596949",
+      "name": "XXII IRONCAT LLARGA",
+      "date": "2027-10-16",
+      "place": "L'AMPOLLA",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatlo.org/competicions/informacio/?idcompeticio=270600",
       "sourceUrl": "https://www.triatlo.org/competicions/?idany=2027&oficial=0",
       "sourceName": "Federació Catalana",
       "dateStatus": "Pendiente de verificar",
@@ -5119,6 +5199,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "cataluna-93065bef0a3233",
+      "name": "III DUATLÓ BTT JOVE D'ANGLÈS",
+      "date": "2027-11-14",
+      "place": "ANGLÈS",
+      "country": "España",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatlo.org/competicions/informacio/?idcompeticio=270650",
+      "sourceUrl": "https://www.triatlo.org/competicions/?idany=2027&oficial=0",
+      "sourceName": "Federació Catalana",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "extremadura-4059ca2f171790",
       "name": "XII DUATLÓN CROS \"VILLA DE MONTIJO\"",
       "date": "2027-11-14",
@@ -5167,8 +5263,8 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "cataluna-a8de4588a52309",
-      "name": "DUATLÓ CROSS JOVE DE CORNELLÀ - ANYS 2010 AL 2015",
+      "id": "cataluna-1ca64c982dd29f",
+      "name": "DUATLÓ CROSS JOVE DE CORNELLÀ",
       "date": "2027-11-21",
       "place": "CORNELLÀ",
       "country": "España",
@@ -5213,22 +5309,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "cataluna-efbbde05407373",
-      "name": "PROVA",
-      "date": "2027-12-31",
-      "place": "BARCELONA",
-      "country": "España",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://www.triatlo.org/competicions/informacio/?idcompeticio=270001",
-      "sourceUrl": "https://www.triatlo.org/competicions/?idany=2027&oficial=0",
-      "sourceName": "Federació Catalana",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
     }
   ],
   "sources": [
@@ -5262,10 +5342,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
+      "message": "Extracción completada Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 12,
       "events": 29,
-      "failedLinks": 0
+      "failedLinks": 1
     },
     {
       "id": "andalucia",
@@ -5344,7 +5424,7 @@
       "status": "ok",
       "message": "Extracción completada",
       "pages": 13,
-      "events": 78,
+      "events": 83,
       "failedLinks": 0
     },
     {
