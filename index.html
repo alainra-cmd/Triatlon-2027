@@ -1445,27 +1445,17 @@ header .stat span{color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.85)!imp
 </style>
 
 <style id="v168-header-image-layout">
-/* Mostrar desde el primer pintado la foto elegida y conservar su proporción completa. */
+/* Foto limpia, sin velo ni capa desenfocada; conservar la imagen completa. */
 header{
- background-image:linear-gradient(180deg,rgba(4,12,22,.08),rgba(4,12,22,.30)),var(--header-photo)!important;
+ background-image:var(--header-photo)!important;
  background-position:center center!important;
- background-size:cover,contain!important;
+ background-size:contain!important;
  background-repeat:no-repeat!important;
  background-color:#071522!important;
 }
 header::before{
- content:"";
- position:absolute;
- inset:-14px;
- z-index:0;
- background-image:var(--header-photo);
- background-position:center center;
- background-size:cover;
- background-repeat:no-repeat;
- filter:blur(14px);
- opacity:.78;
- transform:scale(1.06);
- pointer-events:none;
+ content:none!important;
+ display:none!important;
 }
 header .stats{z-index:2!important}
 </style>
