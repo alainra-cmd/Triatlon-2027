@@ -389,6 +389,10 @@ nav.main-navigation.icon-only-navigation button:focus-visible{outline:3px solid 
 </head>
 <body>
 <header>
+ <div class="brand-lockup" aria-label="Alain Rastrollo, Temporada 2027">
+  <div class="athlete-name">ALAIN RASTROLLO</div>
+  <div class="season-name">TEMPORADA 2027</div>
+ </div>
  <span class="app-version" aria-label="Versión de la aplicación">V16.8</span>
 </header>
 <nav aria-label="Navegación principal" class="main-navigation icon-only-navigation">
@@ -1445,17 +1449,43 @@ header .stat span{color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.85)!imp
 </style>
 
 <style id="v168-header-image-layout">
-/* Foto limpia, sin velo ni capa desenfocada; conservar la imagen completa. */
+/* Encuadre uniforme: cada fotografía llena el recuadro, centrada; marca común en las tres. */
 header{
  background-image:var(--header-photo)!important;
  background-position:center center!important;
- background-size:contain!important;
+ background-size:cover!important;
  background-repeat:no-repeat!important;
  background-color:#071522!important;
 }
 header::before{
  content:none!important;
  display:none!important;
+}
+header .brand-lockup{
+ position:absolute!important;
+ top:14px!important;
+ left:12px!important;
+ right:12px!important;
+ z-index:3!important;
+ text-align:center!important;
+ pointer-events:none!important;
+ text-shadow:0 2px 8px rgba(0,0,0,.85)!important;
+}
+header .brand-lockup .athlete-name{
+ color:#fff!important;
+ font-size:clamp(19px,5.5vw,29px)!important;
+ line-height:1.05!important;
+ font-weight:950!important;
+ letter-spacing:1.2px!important;
+ text-shadow:0 2px 8px rgba(0,0,0,.9)!important;
+}
+header .brand-lockup .season-name{
+ color:#ff9a25!important;
+ font-size:13px!important;
+ letter-spacing:3px!important;
+ margin-top:5px!important;
+ font-weight:900!important;
+ text-shadow:0 2px 7px rgba(0,0,0,.95)!important;
 }
 header .stats{z-index:2!important}
 </style>
