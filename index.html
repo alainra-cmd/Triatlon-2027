@@ -384,8 +384,8 @@ nav.main-navigation.icon-only-navigation button:focus-visible{outline:3px solid 
  var selected=photos[Math.floor(Math.random()*photos.length)];
  // Ajustar el encuadre según la proporción de cada fotografía para no cortar SWIM · BIKE · RUN.
  var position = selected.indexOf("ee93362a-d35c-4366-82bb-e81a0756b904") !== -1 ? "center 82%" :
-                selected.indexOf("70bcd9d6-4f65-4020-9a10-59d10eb35f28") !== -1 ? "center 76%" :
-                "center 48%";
+                selected.indexOf("70bcd9d6-4f65-4020-9a10-59d10eb35f28") !== -1 ? "center 55%" :
+                "center 55%";
  document.documentElement.style.setProperty("--header-photo",'url("'+selected+'")');
  document.documentElement.style.setProperty("--header-photo-position",position);
 })();
@@ -1350,41 +1350,13 @@ render();checkReminders();{const prev=data.lastStatusAttemptAt;const label=docum
 }
 
 <style id="v168-header-photo-full-frame">
-/* Foto completa en primer plano y fondo ampliado/desenfocado para rellenar el banner sin bandas vacías. */
-header{
- position:fixed!important;
- isolation:isolate!important;
- background-image:none!important;
- background-color:#071522!important;
- overflow:hidden!important;
-}
-header::before{
- content:""!important;
- display:block!important;
- position:absolute!important;
- inset:-18px!important;
- z-index:0!important;
- background-image:var(--header-photo)!important;
- background-position:center center!important;
- background-size:cover!important;
- background-repeat:no-repeat!important;
- filter:blur(15px) brightness(.58)!important;
- transform:scale(1.06)!important;
-}
-header::after{
- content:""!important;
- display:block!important;
- position:absolute!important;
- inset:0!important;
- z-index:1!important;
- background-image:var(--header-photo)!important;
- background-position:center center!important;
- background-size:contain!important;
- background-repeat:no-repeat!important;
-}
-header .brand-lockup,header .app-version{
- z-index:3!important;
-}
+/* Se elimina el encuadre contain que reducía la fotografía original. */
+header{background-image:var(--header-photo)!important;background-position:var(--header-photo-position,center 55%)!important;background-size:cover!important;background-repeat:no-repeat!important;background-color:#071522!important;isolation:auto!important}
+header::before,header::after{content:none!important;display:none!important}
+header .brand-lockup{position:absolute!important;top:14px!important;left:12px!important;right:12px!important;z-index:3!important;text-align:center!important;pointer-events:none!important}
+header .brand-lockup .athlete-name{color:#fff!important;text-shadow:0 2px 8px rgba(0,0,0,.9)!important}
+header .brand-lockup .season-name{color:#ff9a25!important;text-shadow:0 2px 7px rgba(0,0,0,.95)!important}
+header .stats{z-index:2!important}
 </style>
 
 </body></html>
@@ -1490,43 +1462,7 @@ header .stat span{color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.85)!imp
 </style>
 
 <style id="v168-header-image-layout">
-/* Mostrar la fotografía completa, sin recortar ninguna zona ni el texto SWIM · BIKE · RUN. */
-header{
- background-image:var(--header-photo)!important;
- background-position:center center!important;
- background-size:contain!important;
- background-repeat:no-repeat!important;
- background-color:#071522!important;
-}
-header::before{
- content:none!important;
- display:none!important;
-}
-header .brand-lockup{
- position:absolute!important;
- top:14px!important;
- left:12px!important;
- right:12px!important;
- z-index:3!important;
- text-align:center!important;
- pointer-events:none!important;
- text-shadow:0 2px 8px rgba(0,0,0,.85)!important;
-}
-header .brand-lockup .athlete-name{
- color:#fff!important;
- font-size:clamp(19px,5.5vw,29px)!important;
- line-height:1.05!important;
- font-weight:950!important;
- letter-spacing:1.2px!important;
- text-shadow:0 2px 8px rgba(0,0,0,.9)!important;
-}
-header .brand-lockup .season-name{
- color:#ff9a25!important;
- font-size:13px!important;
- letter-spacing:3px!important;
- margin-top:5px!important;
- font-weight:900!important;
- text-shadow:0 2px 7px rgba(0,0,0,.95)!important;
-}
-header .stats{z-index:2!important}
+/* Anulación explícita de reglas antiguas: cada foto usa cover y su posición individual. */
+header{background-image:var(--header-photo)!important;background-position:var(--header-photo-position,center 55%)!important;background-size:cover!important;background-repeat:no-repeat!important;background-color:#071522!important}
+header::before,header::after{content:none!important;display:none!important}
 </style>
