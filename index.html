@@ -376,7 +376,7 @@ nav.main-navigation.icon-only-navigation button:focus-visible{outline:3px solid 
 </head>
 <body>
 <header>
- <span class="app-version" aria-label="Versión de la aplicación">V16.6</span>
+ <span class="app-version" aria-label="Versión de la aplicación">V16.7</span>
 </header>
 <nav aria-label="Navegación principal" class="main-navigation icon-only-navigation">
  <button class="active" data-tab="calendar" aria-label="Pruebas" title="Pruebas"><span class="nav-icon" aria-hidden="true">🏁</span><span class="nav-label">Pruebas</span></button>
@@ -1336,10 +1336,23 @@ render();checkReminders();{const prev=data.lastStatusAttemptAt;const label=docum
     "https://github.com/user-attachments/assets/70bcd9d6-4f65-4020-9a10-59d10eb35f28"
   ];
   var header=document.querySelector("header");
-  if(header){
-    var selected=photos[Math.floor(Math.random()*photos.length)];
-    header.style.backgroundImage='url("'+selected+'")';
-  }
+  if(!header) return;
+
+  // Precargar las imágenes y elegir solo entre las que realmente se pueden mostrar.
+  Promise.all(photos.map(function(url){
+    return new Promise(function(resolve){
+      var img=new Image();
+      img.onload=function(){resolve(url);};
+      img.onerror=function(){resolve(null);};
+      img.src=url;
+    });
+  })).then(function(results){
+    var available=results.filter(Boolean);
+    if(!available.length) return;
+    var selected=available[Math.floor(Math.random()*available.length)];
+    // La regla CSS de la cabecera usa !important; hay que igualar su prioridad.
+    header.style.setProperty("background-image",'url("'+selected+'")',"important");
+  });
 })();
 </script>
 </body></html>
