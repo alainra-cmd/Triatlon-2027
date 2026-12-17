@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T04:07:09.384906+00:00",
+  "generatedAt": "2026-12-17T04:16:11.535997+00:00",
   "season": 2027,
   "sourceCount": 29,
-  "successfulSources": 15,
-  "failedSources": 4,
+  "successfulSources": 13,
+  "failedSources": 6,
   "events": [
     {
       "id": "challenge-europe-a59407935cc986",
@@ -86,38 +86,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "andalucia-5ad5e18eae33f0",
-      "name": "Todos los premios de este circuito serán entregados en la Gala Anual de la Delegación Onubense de la Federación Andaluza de Triatlón . Esta ya tiene l",
-      "date": "2027-01-09",
-      "place": "Localidad por confirmar",
-      "country": "España",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://triatlonandalucia.org/noticias/tres-pruebas-por-la-costa-onubense-marcan-la-tonica-del-viii-circuito-provincial-de-triatlon-diputacion-de-huelva-2026/",
-      "sourceUrl": "https://triatlonandalucia.org/",
-      "sourceName": "Federación Andaluza",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "andalucia-8fb80ac8a3e31a",
-      "name": "VIII Gala del Triatlón Onubense 2026 en La Rábida (Palos de la Frontera)",
-      "date": "2027-01-09",
-      "place": "Localidad por confirmar",
-      "country": "España",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://triatlonandalucia.org/actividades-fatri/viii-gala-del-triatlon-onubense-2026-en-la-rabida-palos-de-la-frontera/",
-      "sourceUrl": "https://triatlonandalucia.org/",
-      "sourceName": "Federación Andaluza",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "galicia-c3e5f90ab491a4",
       "name": "Cto Galego- Súper Sprint Duatlón Cros CD/XV/JN",
       "date": "2027-01-10",
@@ -148,23 +116,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-986839b3c09cff",
-      "name": "Duatlón por Equipos",
-      "date": "2027-01-16",
-      "place": "Archena",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "cyl-6309d7d116bd48",
@@ -231,22 +182,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "andalucia-86248df8f6eae3",
-      "name": "Gala del Triatlón Cordobés 2026 en La Victoria",
-      "date": "2027-01-23",
-      "place": "Localidad por confirmar",
-      "country": "España",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://triatlonandalucia.org/actividades-fatri/gala-del-triatlon-cordobes-2026-en-la-victoria/",
-      "sourceUrl": "https://triatlonandalucia.org/",
-      "sourceName": "Federación Andaluza",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "fetri-2027-calendar-275729b0f5c225",
       "name": "Clasificatorio Duatlón de Carnavales Águilas",
       "date": "2027-01-24",
@@ -261,23 +196,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-52bf082e9515b3",
-      "name": "Duatlón de Águilas · Clasificatorio y Regional",
-      "date": "2027-01-24",
-      "place": "Águilas",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "cyl-fed990a94e1f2c",
@@ -310,23 +228,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-d2e7ab7bc16e84",
-      "name": "Duatlón de Menores",
-      "date": "2027-01-31",
-      "place": "Alcantarilla",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "cyl-d878c6136a4eab",
@@ -436,22 +337,6 @@
       "url": "https://fetricantabria.com/evento/campeonato-de-espana-de-triatlon-de-invierno-reinosa-alto-campoo-2027/",
       "sourceUrl": "https://fetricantabria.com/",
       "sourceName": "Federación Cántabra",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "andalucia-f1f0e417999331",
-      "name": "Gala del Triatlón Andaluz 2026 en Écija (Sevilla)",
-      "date": "2027-02-07",
-      "place": "Localidad por confirmar",
-      "country": "España",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://triatlonandalucia.org/actividades-fatri/gala-del-triatlon-andaluz-2026-en-ecija-sevilla/",
-      "sourceUrl": "https://triatlonandalucia.org/",
-      "sourceName": "Federación Andaluza",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -601,23 +486,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "murcia-5035f3a204e861",
-      "name": "Duatlón de Yecla",
-      "date": "2027-02-14",
-      "place": "Yecla",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
       "id": "clm-ffad2b042b8e9a",
       "name": "20 feb",
       "date": "2027-02-20",
@@ -661,22 +529,6 @@
       "url": "https://triatlonmadrid.org/evento/duatlon-escolar-de-rivas/",
       "sourceUrl": "https://triatlonmadrid.org/competiciones/calendario/",
       "sourceName": "Federación Madrileña · Calendario",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "andalucia-0ae8f95a60f161",
-      "name": "Gala del Triatlón Gaditano 2026 en Rota",
-      "date": "2027-02-20",
-      "place": "Localidad por confirmar",
-      "country": "España",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://triatlonandalucia.org/actividades-fatri/gala-del-triatlon-gaditano-2026-en-rota/",
-      "sourceUrl": "https://triatlonandalucia.org/",
-      "sourceName": "Federación Andaluza",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -730,23 +582,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "murcia-813a15d9690a25",
-      "name": "Duatlón Calasparra",
-      "date": "2027-02-21",
-      "place": "Calasparra",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
       "id": "extremadura-693ce53e6eb235",
       "name": "II DUATLÓN VILLAFRANCA DE LOS BARROS",
       "date": "2027-02-21",
@@ -793,23 +628,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-82d15507fd6b7f",
-      "name": "Duatlón de Lorca",
-      "date": "2027-02-27",
-      "place": "Lorca",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "fetri-2027-calendar-c5066deda6ed2f",
@@ -940,23 +758,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "murcia-330d6b4f0bbd23",
-      "name": "Duatlón Orihuela",
-      "date": "2027-03-06",
-      "place": "Orihuela",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
       "id": "fetri-2027-calendar-fab061b17b818c",
       "name": "Clasificatorio Duatlón Ólvega",
       "date": "2027-03-07",
@@ -971,23 +772,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-73a9657c54385f",
-      "name": "Duatlón de Menores",
-      "date": "2027-03-07",
-      "place": "Caravaca de la Cruz",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "clm-c01ebd38185ff5",
@@ -1049,39 +833,6 @@
       "url": "https://triatlonmadrid.org/evento/duatlon-villa-de-vallecas/",
       "sourceUrl": "https://triatlonmadrid.org/competiciones/calendario/",
       "sourceName": "Federación Madrileña · Calendario",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-e34614f739e8da",
-      "name": "Duatlón Torre Pacheco",
-      "date": "2027-03-14",
-      "place": "Torre Pacheco",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
-      "id": "andalucia-6ff3b182eb620a",
-      "name": "Gala del Triatlón Malagueño 2026 en Málaga",
-      "date": "2027-03-17",
-      "place": "Localidad por confirmar",
-      "country": "España",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://triatlonandalucia.org/actividades-fatri/gala-del-triatlon-malagueno-2026-en-malaga/",
-      "sourceUrl": "https://triatlonandalucia.org/",
-      "sourceName": "Federación Andaluza",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -1261,23 +1012,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-ad50152c6a8693",
-      "name": "Triatlón San Pedro del Pinatar",
-      "date": "2027-04-11",
-      "place": "San Pedro del Pinatar",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "aragon-5ede66dbf43307",
@@ -1472,23 +1206,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "murcia-bb517771d15fac",
-      "name": "Final Escolar de Duatlón",
-      "date": "2027-04-24",
-      "place": "San Pedro del Pinatar",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
       "id": "ironman-directory-41397312a0d1a1",
       "name": "IRONMAN 70.3 Venice-Jesolo",
       "date": "2027-04-24",
@@ -1551,23 +1268,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-c4db7a73f55b23",
-      "name": "Triatlón Portman",
-      "date": "2027-04-25",
-      "place": "Portman (La Unión)",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "madrid-5b08e77ad10db8",
@@ -1746,23 +1446,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "murcia-bf5fe87100a320",
-      "name": "Triatlón Orihuela",
-      "date": "2027-05-09",
-      "place": "Orihuela",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
       "id": "fetri-2027-calendar-6400678aeb2225",
       "name": "Copa del Rey y Copa de la Reina de Triatlón Águilas",
       "date": "2027-05-15",
@@ -1811,23 +1494,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "murcia-0b19252780f7f6",
-      "name": "Triatlón de Águilas · Copa del Rey y C.E. Relevos",
-      "date": "2027-05-15",
-      "place": "Águilas",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
       "id": "challenge-europe-e846a676e2e097",
       "name": "Cesenatico",
       "date": "2027-05-16",
@@ -1858,23 +1524,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-5066da4cd845c1",
-      "name": "Final Escolar de Triatlón",
-      "date": "2027-05-22",
-      "place": "Sede por determinar",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "madrid-59c982a813ff99",
@@ -2037,23 +1686,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "murcia-dcdc561ee98d7c",
-      "name": "Triatlón Cartagena",
-      "date": "2027-05-29",
-      "place": "Cartagena",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
       "id": "ironman-directory-53d5455570a328",
       "name": "IRONMAN 70.3 Alghero",
       "date": "2027-05-30",
@@ -2164,23 +1796,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-7672247e11e7a0",
-      "name": "Triatlón de Fuente Álamo · Clasificatorio y Regional",
-      "date": "2027-06-05",
-      "place": "Fuente Álamo",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "clm-256b35b8be6a4b",
@@ -2599,23 +2214,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "murcia-de484c1650adc2",
-      "name": "Triatlón de Yecla",
-      "date": "2027-06-20",
-      "place": "Yecla",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
       "id": "madrid-12e9f55c35c841",
       "name": "ACUATLÓN ESCOLAR ENCINAS DE BOADILLA – CAMPEONATO DE MADRID INFANTIL DE ACUATLÓN",
       "date": "2027-06-26",
@@ -2662,23 +2260,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-0e973e8d5d3b5c",
-      "name": "Triatlón de Menores",
-      "date": "2027-06-26",
-      "place": "Alhama de Murcia",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "ironman-directory-dd1be72f0433f1",
@@ -2951,23 +2532,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-92c83c6e8aecd5",
-      "name": "Triatlón Blanca",
-      "date": "2027-07-17",
-      "place": "Blanca",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "galicia-8a81c5b30c74ca",
@@ -3274,23 +2838,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "murcia-29764489f706a3",
-      "name": "Acuatlón Alguazas",
-      "date": "2027-09-04",
-      "place": "Alguazas",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
       "id": "ironman-directory-a4eacf0244e444",
       "name": "IRONMAN 70.3 Maastricht-Limburg",
       "date": "2027-09-05",
@@ -3353,23 +2900,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-a41dbc2eb56b32",
-      "name": "Acuatlón Mazarrón",
-      "date": "2027-09-12",
-      "place": "Mazarrón",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "ironman-directory-24677acd864ac3",
@@ -3450,23 +2980,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "murcia-840f87049dc2de",
-      "name": "Acuatlón Santomera",
-      "date": "2027-09-18",
-      "place": "Santomera",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
     },
     {
       "id": "ironman-directory-bd6e9b38c99373",
@@ -3805,23 +3318,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "murcia-627d425f01a1d7",
-      "name": "Duatlón Cross La Unión",
-      "date": "2027-10-24",
-      "place": "La Unión",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
       "id": "challenge-europe-d3008b4fab0b75",
       "name": "Forte Village",
       "date": "2027-10-24",
@@ -3918,23 +3414,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "murcia-fbe76879ff2ef8",
-      "name": "Duatlón Cross Santomera",
-      "date": "2027-11-07",
-      "place": "Santomera",
-      "country": "Spain",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceUrl": "https://trimurcia.es/wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf",
-      "sourceName": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios",
-      "notes": "Calendario provisional FTRM 2027; sujeto a actualizaciones."
-    },
-    {
       "id": "clm-87d26ef16cef75",
       "name": "XXI Duatlón Cross Campo de Criptana",
       "date": "2027-11-07",
@@ -3972,10 +3451,10 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "needs_review",
-      "message": "Se han consultado 8 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
-      "pages": 8,
+      "message": "Se han consultado 11 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /organizer/a7e9c49d-52ae-11f1-ab14-d843aeedbba0: HTTPSConnectionPool(host='competicion.triatlon.org', port=443): Max retries exceeded with ; /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
+      "pages": 11,
       "events": 0,
-      "failedLinks": 5
+      "failedLinks": 2
     },
     {
       "id": "world-triathlon",
@@ -3990,7 +3469,7 @@
       "id": "addon-sport",
       "name": "Add On Sport · Eventos e inscripciones",
       "status": "error",
-      "message": "525 Server Error: <none> for url: https://www.addonsport.com/",
+      "message": "521 Server Error: <none> for url: https://www.addonsport.com/",
       "pages": 0,
       "events": 0
     },
@@ -3998,18 +3477,18 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
-      "pages": 9,
+      "message": "Extracción completada Enlaces secundarios fallidos: /organizer/a7e9c49d-52ae-11f1-ab14-d843aeedbba0: HTTPSConnectionPool(host='competicion.triatlon.org', port=443): Max retries exceeded with ",
+      "pages": 12,
       "events": 28,
-      "failedLinks": 4
+      "failedLinks": 1
     },
     {
       "id": "andalucia",
       "name": "Federación Andaluza",
-      "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
-      "events": 6,
+      "status": "needs_review",
+      "message": "Se han consultado 1 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
+      "pages": 1,
+      "events": 0,
       "failedLinks": 0
     },
     {
@@ -4024,11 +3503,10 @@
     {
       "id": "asturias",
       "name": "Federación Asturiana · Eventos",
-      "status": "needs_review",
-      "message": "Se han consultado 7 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
-      "pages": 7,
-      "events": 0,
-      "failedLinks": 0
+      "status": "error",
+      "message": "HTTPSConnectionPool(host='triatlonasturias.es', port=443): Max retries exceeded with url: /events/ (Caused by NewConnectionError(\"HTTPSConnection(host='triatlonasturias.es', port=4",
+      "pages": 0,
+      "events": 0
     },
     {
       "id": "baleares",
@@ -4086,8 +3564,8 @@
       "id": "euskadi",
       "name": "Euskadiko Triatloi Federazioa · Calendario",
       "status": "needs_review",
-      "message": "Se han consultado 6 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
-      "pages": 6,
+      "message": "Se han consultado 1 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
+      "pages": 1,
       "events": 0,
       "failedLinks": 0
     },
@@ -4121,11 +3599,10 @@
     {
       "id": "murcia",
       "name": "Federación de Murcia · Calendario provisional 2027 (PDF)",
-      "status": "ok",
-      "message": "Extracción completada",
-      "pages": 1,
-      "events": 25,
-      "failedLinks": 0
+      "status": "error",
+      "message": "HTTPSConnectionPool(host='trimurcia.es', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/Calendario-Provisional-FTRM-2027.pdf (Caused by ConnectTimeoutError(<",
+      "pages": 0,
+      "events": 0
     },
     {
       "id": "navarra",
