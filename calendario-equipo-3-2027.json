@@ -6,11 +6,6 @@
   "extraction_rule": "Trabajo: número 3 en cualquiera de las filas A, B o C. X: día marcado con una cruz. Las filas DNP no se interpretan como días de trabajo.",
   "days": [
     {
-      "date": "2027-01-01",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
       "date": "2027-01-02",
       "type": "work",
       "label": "Equipo 3"
@@ -22,6 +17,11 @@
     },
     {
       "date": "2027-01-04",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-01-10",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -46,6 +46,16 @@
       "label": "Equipo 3"
     },
     {
+      "date": "2027-01-15",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-01-20",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
       "date": "2027-01-21",
       "type": "work",
       "label": "Equipo 3"
@@ -66,9 +76,14 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-01-31",
-      "type": "x",
-      "label": "Día X"
+      "date": "2027-01-25",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-01-30",
+      "type": "work",
+      "label": "Equipo 3"
     },
     {
       "date": "2027-02-01",
