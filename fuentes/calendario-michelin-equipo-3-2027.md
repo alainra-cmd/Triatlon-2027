@@ -5,7 +5,8 @@
 - **Sistema:** SV 312 SF-Z
 - **Equipo:** 3
 - **Jornada anual indicada:** 1497,6 horas
-- **Extracción:** se consideran días de trabajo las fechas en las que aparece el número `3` en cualquiera de las filas A, B o C. Las fechas marcadas con una X se registran aparte como `type: x`. Las filas DNP no se consideran días de trabajo.
+- **Extracción revisada:** lectura visual ampliada de los doce bloques mensuales. Se incluyen las marcas `3` y `TR3` únicamente en las filas A, B y C como trabajo. Las X se registran aparte. DNP, VAC, NB/NV y Bloque no se contabilizan como trabajo.
+- **Resultado:** 191 días de trabajo y 12 días X.
 - **JSON asociado:** `calendario-equipo-3-2027.json`
 
-El PDF original se ha incorporado como documento fuente del proyecto. Esta ficha identifica la página y los criterios usados para generar el calendario JSON.
+La extracción anterior se sustituyó tras detectar errores de lectura en varios meses. Este JSON es la revisión completa basada en la página 72 del documento original.
