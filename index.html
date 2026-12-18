@@ -432,6 +432,38 @@ nav.main-navigation.icon-only-navigation button:focus-visible{outline:3px solid 
 }
 </style>
 
+
+<style id="v169-settings-viewport-stability">
+/* Evitar que el navegador móvil aumente automáticamente la escala tipográfica al abrir Ajustes. */
+html{
+ -webkit-text-size-adjust:100%!important;
+ text-size-adjust:100%!important;
+}
+#settings{
+ width:100%!important;
+ max-width:100%!important;
+ min-width:0!important;
+}
+#settings,
+#settings *{
+ min-width:0;
+}
+#settings .card,
+#settings .scan-results,
+#settings .source-item,
+#settings p,
+#settings h2,
+#settings h3{
+ max-width:100%;
+ overflow-wrap:anywhere;
+}
+#settings img,
+#settings iframe,
+#settings table{
+ max-width:100%!important;
+}
+</style>
+
 </head>
 <body>
 <header>
