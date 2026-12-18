@@ -1,0 +1,15 @@
+{
+  "team": 3,
+  "year": 2027,
+  "system": "SV 312 SF-Z",
+  "source": "13 - SV 312+5 SF-Z 2027.pdf, página impresa 72 (página 4 del PDF)",
+  "extraction_rule": "Trabajo: número 3 en cualquiera de las filas A, B o C. X: día marcado con una cruz. Las filas DNP no se interpretan como días de trabajo.",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "type": "work",
+      "label": "Equipo 3"
+    }
+  ],
+  "xDays": []
+}
