@@ -3,7 +3,7 @@
   "year": 2027,
   "system": "SV 312 SF-Z",
   "source": "13 - SV 312+5 SF-Z 2027.pdf, página impresa 72 (página 4 del PDF)",
-  "extraction_rule": "Trabajo: número 3 en cualquiera de las filas A, B o C. X: día marcado con una cruz. Las filas DNP no se interpretan como días de trabajo.",
+  "extraction_rule": "Revisión visual ampliada de la página completa. Se incluyen las marcas 3 y TR3 únicamente en las filas A, B y C como trabajo. Las X se registran aparte; DNP, VAC, NB/NV y Bloque no se contabilizan como trabajo.",
   "days": [
     {
       "date": "2027-01-02",
@@ -86,6 +86,11 @@
       "label": "Equipo 3"
     },
     {
+      "date": "2027-01-31",
+      "type": "x",
+      "label": "Día X"
+    },
+    {
       "date": "2027-02-01",
       "type": "work",
       "label": "Equipo 3"
@@ -106,12 +111,12 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-02-05",
+      "date": "2027-02-09",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-02-06",
+      "date": "2027-02-10",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -136,12 +141,12 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-02-15",
+      "date": "2027-02-19",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-02-16",
+      "date": "2027-02-20",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -191,7 +196,7 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-03-10",
+      "date": "2027-03-06",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -221,7 +226,7 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-03-20",
+      "date": "2027-03-16",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -247,16 +252,16 @@
     },
     {
       "date": "2027-03-25",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-03-25",
       "type": "x",
       "label": "Día X"
     },
     {
-      "date": "2027-03-30",
+      "date": "2027-03-31",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-04-01",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -341,7 +346,7 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-05-01",
+      "date": "2027-04-30",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -361,7 +366,7 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-05-09",
+      "date": "2027-05-05",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -391,17 +396,7 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-05-19",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-05-20",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-05-21",
+      "date": "2027-05-15",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -421,12 +416,7 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-05-29",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-05-30",
+      "date": "2027-05-25",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -434,6 +424,11 @@
       "date": "2027-05-30",
       "type": "x",
       "label": "Día X"
+    },
+    {
+      "date": "2027-05-31",
+      "type": "work",
+      "label": "Equipo 3"
     },
     {
       "date": "2027-06-01",
@@ -456,17 +451,77 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-06-07",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-06-08",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
       "date": "2027-06-09",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-10",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-11",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-12",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-13",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-14",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-19",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-20",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-21",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-22",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-23",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-24",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-29",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-06-30",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-07-01",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -481,12 +536,17 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-07-09",
+      "date": "2027-07-04",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-07-10",
+      "date": "2027-07-07",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-07-08",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -496,87 +556,12 @@
       "label": "Día X"
     },
     {
-      "date": "2027-07-11",
+      "date": "2027-08-02",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-07-12",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-13",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-16",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-17",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-18",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-19",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-20",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-23",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-26",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-27",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-28",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-30",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-07-31",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-08-06",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-08-07",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-08-08",
+      "date": "2027-08-03",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -591,7 +576,22 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-08-15",
+      "date": "2027-08-11",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-08-12",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-08-13",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-08-14",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -626,7 +626,7 @@
       "label": "Día X"
     },
     {
-      "date": "2027-08-25",
+      "date": "2027-08-23",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -647,11 +647,6 @@
     },
     {
       "date": "2027-08-29",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-08-29",
       "type": "x",
       "label": "Día X"
     },
@@ -661,7 +656,7 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-09-05",
+      "date": "2027-08-31",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -672,6 +667,11 @@
     },
     {
       "date": "2027-09-06",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-09-07",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -751,22 +751,12 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-10-04",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
       "date": "2027-10-05",
       "type": "work",
       "label": "Equipo 3"
     },
     {
       "date": "2027-10-06",
-      "type": "work",
-      "label": "Equipo 3"
-    },
-    {
-      "date": "2027-10-07",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -782,6 +772,11 @@
     },
     {
       "date": "2027-10-09",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-10-10",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -811,7 +806,7 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-10-24",
+      "date": "2027-10-20",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -841,67 +836,97 @@
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-01",
+      "date": "2027-10-30",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-02",
+      "date": "2027-11-04",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-03",
+      "date": "2027-11-05",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-10",
+      "date": "2027-11-06",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-11",
+      "date": "2027-11-07",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-12",
+      "date": "2027-11-08",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-13",
+      "date": "2027-11-09",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-13",
+      "date": "2027-11-14",
       "type": "x",
       "label": "Día X"
     },
     {
-      "date": "2027-11-20",
+      "date": "2027-11-15",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-21",
+      "date": "2027-11-16",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-22",
+      "date": "2027-11-17",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-23",
+      "date": "2027-11-18",
       "type": "work",
       "label": "Equipo 3"
     },
     {
-      "date": "2027-11-30",
+      "date": "2027-11-19",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-11-24",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-11-25",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-11-26",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-11-27",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-11-28",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-11-29",
       "type": "work",
       "label": "Equipo 3"
     },
@@ -990,7 +1015,7 @@
     "2027-08-29",
     "2027-09-05",
     "2027-10-07",
-    "2027-11-13",
+    "2027-11-14",
     "2027-12-06",
     "2027-12-07",
     "2027-12-08"
