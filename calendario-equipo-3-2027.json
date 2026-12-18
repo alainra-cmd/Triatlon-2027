@@ -401,6 +401,16 @@
       "label": "Equipo 3"
     },
     {
+      "date": "2027-05-20",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-05-21",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
       "date": "2027-05-22",
       "type": "work",
       "label": "Equipo 3"
@@ -547,6 +557,11 @@
     },
     {
       "date": "2027-07-08",
+      "type": "work",
+      "label": "Equipo 3"
+    },
+    {
+      "date": "2027-07-09",
       "type": "work",
       "label": "Equipo 3"
     },
