@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T05:13:15.202144+00:00",
+  "generatedAt": "2026-12-19T17:07:33.507774+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 17,
-  "failedSources": 4,
+  "failedSources": 3,
   "events": [
     {
       "id": "challenge-europe-a59407935cc986",
@@ -3914,22 +3914,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "aragon-b92f2132a2e5fa",
-      "name": "← Anterior ★ Cto VI TRIATLÓN SUPERSPRINT DE BIOTA - Cto. de Aragón de Triatlón Supersprint 2027 25 julio 2027",
-      "date": "2027-07-25",
-      "place": "Localidad por confirmar",
-      "country": "España",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://www.triatlonaragon.org/Competicion/28272/vi-triatlon-supersprint-de-biota-cto-de-aragon-de-triatlon-supersprint-2027",
-      "sourceUrl": "https://www.triatlonaragon.org/Competiciones",
-      "sourceName": "Federación Aragonesa · Competiciones",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "ironman-directory-77b6a4691b503a",
       "name": "IRONMAN Tallinn",
       "date": "2027-08-07",
@@ -5263,6 +5247,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "aragon-02e4277df93fa7",
+      "name": "← Anterior Escolar I Duatlón Escolar La Val 27 noviembre 2027",
+      "date": "2027-11-27",
+      "place": "Localidad por confirmar",
+      "country": "España",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://www.triatlonaragon.org/Competicion/28279/i-duatlon-escolar-la-val",
+      "sourceUrl": "https://www.triatlonaragon.org/Competiciones",
+      "sourceName": "Federación Aragonesa · Competiciones",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "cataluna-dc3a38117b6ee1",
       "name": "DUATLÓ DE MUNTANYA INFANTIL A LA ROCA DEL VALLÈS",
       "date": "2027-11-28",
@@ -5326,10 +5326,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
+      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 12,
       "events": 29,
-      "failedLinks": 0
+      "failedLinks": 1
     },
     {
       "id": "andalucia",
@@ -5370,10 +5370,10 @@
       "id": "canarias",
       "name": "Federación Canaria",
       "status": "needs_review",
-      "message": "Se han consultado 12 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /en/0reviewslke/financial-fraud-prevention: 404 Client Error: Not Found for url: https://www.fecantri.org/en/0reviewslke/financial-fra",
-      "pages": 12,
+      "message": "Se han consultado 13 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
+      "pages": 13,
       "events": 0,
-      "failedLinks": 1
+      "failedLinks": 0
     },
     {
       "id": "cantabria",
@@ -5468,10 +5468,11 @@
     {
       "id": "rioja",
       "name": "Federación Riojana",
-      "status": "error",
-      "message": "403 Client Error: Forbidden for url: https://fertriatlon.com/",
-      "pages": 0,
-      "events": 0
+      "status": "needs_review",
+      "message": "Se han consultado 8 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión.",
+      "pages": 8,
+      "events": 0,
+      "failedLinks": 0
     },
     {
       "id": "valencia",
