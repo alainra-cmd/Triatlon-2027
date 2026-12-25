@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:06:02.147985+00:00",
+  "generatedAt": "2026-12-25T18:49:25.352766+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 18,
@@ -65,6 +65,22 @@
       "url": "https://www.triatloncastillayleon.com/evento/duatlon-supersprint-y-duatlon-de-menores-de-fresnillo-de-las-duenas-burgos-%c2%b7-cpto-cyl-de-duatlon-supersprint/",
       "sourceUrl": "https://www.triatloncastillayleon.com/",
       "sourceName": "Federación Castilla y León",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "asturias-7d35bfb6fe6281",
+      "name": "CONCENTRACION TECNIFICACION ENERO 2027",
+      "date": "2027-01-02",
+      "place": "Localidad por confirmar",
+      "country": "Portugal",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonasturias.es/events/concentracion-tecnificacion-enero-2027/",
+      "sourceUrl": "https://triatlonasturias.es/events/",
+      "sourceName": "Federación Asturiana · Eventos",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -3062,22 +3078,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "asturias-a6c601804f1a2b",
-      "name": "Campeonato de Asturias de Triatlón de Media Distancia",
-      "date": "2027-05-30",
-      "place": "Localización Llanes",
-      "country": "España",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Campeonato+de+Asturias+de+Triatl%C3%B3n+de+Media+Distancia&dates=20270529T220000Z/20270530T220000Z&details=Pr%C3%B3ximamente...&location=",
-      "sourceUrl": "https://triatlonasturias.es/events/",
-      "sourceName": "Federación Asturiana · Eventos",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "ironman-directory-53d5455570a328",
       "name": "IRONMAN 70.3 Alghero",
       "date": "2027-05-30",
@@ -5775,8 +5775,8 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "asturias-74cec1e7d5b6dc",
-      "name": "Campeonato de Asturias de Duatlón Cros",
+      "id": "asturias-83c7a8583c3f40",
+      "name": "Campeonato de Asturias de Duatlón Cros Navidad",
       "date": "2027-12-18",
       "place": "Lugones",
       "country": "España",
@@ -5796,10 +5796,10 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "needs_review",
-      "message": "Se han consultado 9 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
-      "pages": 9,
+      "message": "Se han consultado 11 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr; /competiciones/ligas-duatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/ligas-duatlon/",
+      "pages": 11,
       "events": 0,
-      "failedLinks": 4
+      "failedLinks": 2
     },
     {
       "id": "world-triathlon",
@@ -5814,7 +5814,7 @@
       "id": "addon-sport",
       "name": "Add On Sport · Eventos e inscripciones",
       "status": "error",
-      "message": "525 Server Error: <none> for url: https://www.addonsport.com/",
+      "message": "521 Server Error: <none> for url: https://www.addonsport.com/",
       "pages": 0,
       "events": 0
     },
@@ -5866,7 +5866,7 @@
       "id": "canarias",
       "name": "Federación Canaria",
       "status": "needs_review",
-      "message": "Se han consultado 12 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /en/hszguides1sb/wallet-theft-prevention-device: 404 Client Error: Not Found for url: https://www.fecantri.org/en/hszguides1sb/wallet-theft",
+      "message": "Se han consultado 12 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /en/klfeaturesk/identity-theft-prevention: 404 Client Error: Not Found for url: https://www.fecantri.org/en/klfeaturesk/identity-thef",
       "pages": 12,
       "events": 0,
       "failedLinks": 1
