@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:56:28.410264+00:00",
+  "generatedAt": "2026-12-26T17:49:04.764584+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 18,
@@ -3078,6 +3078,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "asturias-a6c601804f1a2b",
+      "name": "Campeonato de Asturias de Triatlón de Media Distancia",
+      "date": "2027-05-30",
+      "place": "Localización Llanes",
+      "country": "España",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Campeonato+de+Asturias+de+Triatl%C3%B3n+de+Media+Distancia&dates=20270529T220000Z/20270530T220000Z&details=Pr%C3%B3ximamente...&location=",
+      "sourceUrl": "https://triatlonasturias.es/events/",
+      "sourceName": "Federación Asturiana · Eventos",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "ironman-directory-53d5455570a328",
       "name": "IRONMAN 70.3 Alghero",
       "date": "2027-05-30",
@@ -5773,22 +5789,6 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
-      "id": "asturias-83c7a8583c3f40",
-      "name": "Campeonato de Asturias de Duatlón Cros Navidad",
-      "date": "2027-12-18",
-      "place": "Lugones",
-      "country": "España",
-      "type": "Duatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://triatlonasturias.es/events/campeonato-de-asturias-de-duatlon-cros/",
-      "sourceUrl": "https://triatlonasturias.es/events/",
-      "sourceName": "Federación Asturiana · Eventos",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
     }
   ],
   "sources": [
@@ -5796,10 +5796,10 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "needs_review",
-      "message": "Se han consultado 11 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr; /competiciones/ligas-duatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/ligas-duatlon/",
-      "pages": 11,
+      "message": "Se han consultado 9 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr",
+      "pages": 9,
       "events": 0,
-      "failedLinks": 2
+      "failedLinks": 4
     },
     {
       "id": "world-triathlon",
@@ -5814,7 +5814,7 @@
       "id": "addon-sport",
       "name": "Add On Sport · Eventos e inscripciones",
       "status": "error",
-      "message": "521 Server Error: <none> for url: https://www.addonsport.com/",
+      "message": "525 Server Error: <none> for url: https://www.addonsport.com/",
       "pages": 0,
       "events": 0
     },
@@ -5822,10 +5822,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
+      "message": "Extracción completada Enlaces secundarios fallidos: /grupos-edad/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 12,
       "events": 28,
-      "failedLinks": 0
+      "failedLinks": 1
     },
     {
       "id": "andalucia",
@@ -5858,7 +5858,7 @@
       "id": "baleares",
       "name": "Federació Balear",
       "status": "error",
-      "message": "HTTPSConnectionPool(host='fetrib.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='fetrib.com', port=443): Failed to resolve '",
+      "message": "500 Server Error: Internal Server Error for url: https://fetrib.com/",
       "pages": 0,
       "events": 0
     },
