@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:32:18.822985+00:00",
+  "generatedAt": "2026-12-29T07:08:34.803779+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 18,
@@ -5796,10 +5796,10 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "needs_review",
-      "message": "Se han consultado 10 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr; /competiciones/ligas-duatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/ligas-duatlon/",
-      "pages": 10,
+      "message": "Se han consultado 11 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr; /competiciones/ligas-duatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/ligas-duatlon/",
+      "pages": 11,
       "events": 0,
-      "failedLinks": 3
+      "failedLinks": 2
     },
     {
       "id": "world-triathlon",
@@ -5814,7 +5814,7 @@
       "id": "addon-sport",
       "name": "Add On Sport · Eventos e inscripciones",
       "status": "error",
-      "message": "521 Server Error: <none> for url: https://www.addonsport.com/",
+      "message": "525 Server Error: <none> for url: https://www.addonsport.com/",
       "pages": 0,
       "events": 0
     },
