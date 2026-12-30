@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:05:15.428449+00:00",
+  "generatedAt": "2026-12-30T06:23:04.232888+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 18,
@@ -5918,7 +5918,7 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
       "pages": 12,
       "events": 28,
       "failedLinks": 1
