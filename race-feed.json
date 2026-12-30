@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:23:04.232888+00:00",
+  "generatedAt": "2026-12-30T19:36:05.641029+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 18,
@@ -311,8 +311,8 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "cataluna-0eb51b093a0dff",
-      "name": "DUATLÓ DE GRANOLLERS JOVE CIRCUIT BARCELONA",
+      "id": "cataluna-9aa19887b94706",
+      "name": "DUATLÓ DE GRANOLLERS JOVE CIRCUIT BARCELONA-ANYS 2010 AL 2015",
       "date": "2027-01-17",
       "place": "MONTMELÓ",
       "country": "España",
@@ -5341,6 +5341,22 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
+      "id": "andalucia-57a8534bc7ae98",
+      "name": "El XVII Andalucía Desafío Doñana abre inscripciones y albergará los campeonatos autonómicos de media y larga distancia",
+      "date": "2027-10-16",
+      "place": "Localidad por confirmar",
+      "country": "Spain",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonandalucia.org/noticias/el-xvii-andalucia-desafio-donana-abre-inscripciones-y-albergara-los-campeonatos-autonomicos-de-media-y-larga-distancia/",
+      "sourceUrl": "https://triatlonandalucia.org/",
+      "sourceName": "Federación Andaluza",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
       "id": "cataluna-011167d031a1f4",
       "name": "IRONCAT CURTA",
       "date": "2027-10-16",
@@ -5885,6 +5901,22 @@
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "asturias-83c7a8583c3f40",
+      "name": "Campeonato de Asturias de Duatlón Cros Navidad",
+      "date": "2027-12-18",
+      "place": "Lugones",
+      "country": "España",
+      "type": "Duatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://triatlonasturias.es/events/campeonato-de-asturias-de-duatlon-cros/",
+      "sourceUrl": "https://triatlonasturias.es/events/",
+      "sourceName": "Federación Asturiana · Eventos",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
     }
   ],
   "sources": [
@@ -5918,10 +5950,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
-      "pages": 12,
+      "message": "Extracción completada",
+      "pages": 13,
       "events": 28,
-      "failedLinks": 1
+      "failedLinks": 0
     },
     {
       "id": "andalucia",
@@ -5929,7 +5961,7 @@
       "status": "ok",
       "message": "Extracción completada",
       "pages": 13,
-      "events": 11,
+      "events": 12,
       "failedLinks": 0
     },
     {
@@ -5947,7 +5979,7 @@
       "status": "ok",
       "message": "Extracción completada",
       "pages": 13,
-      "events": 16,
+      "events": 17,
       "failedLinks": 0
     },
     {
@@ -5972,7 +6004,7 @@
       "name": "Federación Cántabra",
       "status": "ok",
       "message": "Extracción completada",
-      "pages": 6,
+      "pages": 7,
       "events": 6,
       "failedLinks": 0
     },
