@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:54:43.253232+00:00",
+  "generatedAt": "2027-01-01T19:57:33.167011+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 17,
@@ -5812,7 +5812,7 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "needs_review",
-      "message": "Se han consultado 10 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr; /competiciones/ligas-duatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/ligas-duatlon/",
+      "message": "Se han consultado 10 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr; /competiciones/ligas-duatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/ligas-duatlon/",
       "pages": 10,
       "events": 0,
       "failedLinks": 3
@@ -5838,10 +5838,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada",
-      "pages": 13,
+      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
+      "pages": 12,
       "events": 28,
-      "failedLinks": 0
+      "failedLinks": 1
     },
     {
       "id": "andalucia",
