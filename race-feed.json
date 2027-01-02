@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:57:33.167011+00:00",
+  "generatedAt": "2027-01-02T06:09:44.324417+00:00",
   "season": 2027,
   "sourceCount": 29,
   "successfulSources": 17,
@@ -70,22 +70,6 @@
       "status": "Extraída de calendario oficial; revisar cambios"
     },
     {
-      "id": "cantabria-98f3eb061d8894",
-      "name": "Events",
-      "date": "2027-01-01",
-      "place": "Localidad por confirmar",
-      "country": "Spain",
-      "type": "Triatlón",
-      "distance": "Por confirmar",
-      "franchise": "",
-      "url": "https://fetricantabria.com/calendariocompeticiones/list/",
-      "sourceUrl": "https://fetricantabria.com/",
-      "sourceName": "Federación Cántabra",
-      "dateStatus": "Pendiente de verificar",
-      "availability": "Por verificar",
-      "status": "Extraída de calendario oficial; revisar cambios"
-    },
-    {
       "id": "cyl-809795cd130b96",
       "name": "Próximos Eventos",
       "date": "2027-01-01",
@@ -145,6 +129,22 @@
       "url": "https://triatlonasturias.es/events/concentracion-tecnificacion-enero-2027/",
       "sourceUrl": "https://triatlonasturias.es/events/",
       "sourceName": "Federación Asturiana · Eventos",
+      "dateStatus": "Pendiente de verificar",
+      "availability": "Por verificar",
+      "status": "Extraída de calendario oficial; revisar cambios"
+    },
+    {
+      "id": "cantabria-3a399d76a25af4",
+      "name": "Events",
+      "date": "2027-01-02",
+      "place": "Localidad por confirmar",
+      "country": "Spain",
+      "type": "Triatlón",
+      "distance": "Por confirmar",
+      "franchise": "",
+      "url": "https://fetricantabria.com/calendariocompeticiones/list/",
+      "sourceUrl": "https://fetricantabria.com/",
+      "sourceName": "Federación Cántabra",
       "dateStatus": "Pendiente de verificar",
       "availability": "Por verificar",
       "status": "Extraída de calendario oficial; revisar cambios"
@@ -525,10 +525,10 @@
       "date": "2027-01-24",
       "place": "Localidad por confirmar",
       "country": "España",
-      "type": "Triatlón",
+      "type": "Duatlón",
       "distance": "Por confirmar",
       "franchise": "",
-      "url": "https://www.triatloncastillayleon.com/evento/curso-de-oficiales-nivel-1-enero-2027-nacional-y-autonomico/#ftcyl-info-22803-9c1f42",
+      "url": "https://www.triatloncastillayleon.com/eventos/categoria/duprox/",
       "sourceUrl": "https://www.triatloncastillayleon.com/",
       "sourceName": "Federación Castilla y León",
       "dateStatus": "Pendiente de verificar",
@@ -5812,10 +5812,10 @@
       "id": "fetri",
       "name": "FETRI · España",
       "status": "needs_review",
-      "message": "Se han consultado 10 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /direccion-tecnica/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22); /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr; /competiciones/ligas-duatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/ligas-duatlon/",
-      "pages": 10,
+      "message": "Se han consultado 11 páginas, pero no se han reconocido pruebas de 2027. Esto NO confirma que la federación carezca de calendario; requiere revisión. Enlaces secundarios fallidos: /competiciones/liga-talento-de-triatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/liga-talento-de-tr; /competiciones/ligas-duatlon/: 404 Client Error: Not Found for url: https://triatlon.org/competiciones/ligas-duatlon/",
+      "pages": 11,
       "events": 0,
-      "failedLinks": 3
+      "failedLinks": 2
     },
     {
       "id": "world-triathlon",
@@ -5838,10 +5838,10 @@
       "id": "fetri-2027-calendar",
       "name": "FETRI · Calendario nacional e internacional 2027",
       "status": "ok",
-      "message": "Extracción completada Enlaces secundarios fallidos: /paratriatlon/calendario/: HTTPSConnectionPool(host='triatlon.org', port=443): Read timed out. (read timeout=22)",
-      "pages": 12,
+      "message": "Extracción completada",
+      "pages": 13,
       "events": 28,
-      "failedLinks": 1
+      "failedLinks": 0
     },
     {
       "id": "andalucia",
